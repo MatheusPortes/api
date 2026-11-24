@@ -15,7 +15,7 @@
     {
       "name": "Cragbiter",
       "unlock": "Normal Attack",
-      "description": "Normal Attack\nPerforms up to 4 consecutive spear strikes.\nCharged Attack\nConsumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.\nPlunging Attack\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "description": "Normal Attack\nPerforms up to 4 consecutive spear strikes.\n\nCharged Attack\nConsumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.\n\nPlunging Attack\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
       "upgrades": [
         {
           "name": "1-Hit DMG",
@@ -23,131 +23,196 @@
           "target": "normal_attack",
           "power": [
             {
+              "value": "49.3984%",
               "level": 1,
-              "value": "49.4%",
               "components": [
                 {
-                  "scalings": 0.494,
+                  "scalings": 0.493984,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "53.4192%",
               "level": 2,
-              "value": "53.4%",
               "components": [
                 {
-                  "scalings": 0.534,
+                  "scalings": 0.534192,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "57.44%",
               "level": 3,
-              "value": "57.4%",
               "components": [
                 {
-                  "scalings": 0.574,
+                  "scalings": 0.5744,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "63.184%",
               "level": 4,
-              "value": "63.2%",
               "components": [
                 {
-                  "scalings": 0.632,
+                  "scalings": 0.63184,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "67.2048%",
               "level": 5,
-              "value": "67.2%",
               "components": [
                 {
-                  "scalings": 0.672,
+                  "scalings": 0.672048,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
-              "level": 6,
               "value": "71.8%",
+              "level": 6,
               "components": [
                 {
                   "scalings": 0.718,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "78.1184%",
               "level": 7,
-              "value": "78.1%",
               "components": [
                 {
-                  "scalings": 0.7809999999999999,
+                  "scalings": 0.781184,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "84.4368%",
               "level": 8,
-              "value": "84.4%",
               "components": [
                 {
-                  "scalings": 0.8440000000000001,
+                  "scalings": 0.844368,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "90.7552%",
               "level": 9,
-              "value": "90.8%",
               "components": [
                 {
-                  "scalings": 0.9079999999999999,
+                  "scalings": 0.907552,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "97.648%",
               "level": 10,
-              "value": "97.6%",
               "components": [
                 {
-                  "scalings": 0.976,
+                  "scalings": 0.97648,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "104.5408%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.045408,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "111.4336%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.114336,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "118.3264%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.183264,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "125.2192%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.252192,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "132.112%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 1.32112,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
                   }
                 }
               ]
@@ -155,206 +220,403 @@
           ]
         },
         {
-          "name": "2-Hit DMG",
+          "name": "2-Hit DMG (1)",
           "damageType": "PHYSICAL",
           "target": "normal_attack",
           "power": [
             {
+              "value": "27.569%",
               "level": 1,
-              "value": "27.6%+30.6%",
               "components": [
                 {
-                  "scalings": 0.276,
+                  "scalings": 0.27569,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
-                  }
-                },
-                {
-                  "scalings": 0.306,
-                  "conditional": {
-                    "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "29.813%",
               "level": 2,
-              "value": "29.8%+33.1%",
               "components": [
                 {
-                  "scalings": 0.298,
+                  "scalings": 0.29813,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
-                  }
-                },
-                {
-                  "scalings": 0.331,
-                  "conditional": {
-                    "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "32.057%",
               "level": 3,
-              "value": "32.1%+35.6%",
               "components": [
                 {
-                  "scalings": 0.321,
+                  "scalings": 0.32057,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
-                  }
-                },
-                {
-                  "scalings": 0.35600000000000004,
-                  "conditional": {
-                    "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "35.2627%",
               "level": 4,
-              "value": "35.3%+39.2%",
               "components": [
                 {
-                  "scalings": 0.353,
+                  "scalings": 0.352627,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
-                  }
-                },
-                {
-                  "scalings": 0.392,
-                  "conditional": {
-                    "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "37.5067%",
               "level": 5,
-              "value": "37.5%+41.7%",
               "components": [
                 {
-                  "scalings": 0.375,
+                  "scalings": 0.375067,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
-                  }
-                },
-                {
-                  "scalings": 0.41700000000000004,
-                  "conditional": {
-                    "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "40.0713%",
               "level": 6,
-              "value": "40.1%+44.5%",
               "components": [
                 {
-                  "scalings": 0.401,
+                  "scalings": 0.400713,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
-                  }
-                },
-                {
-                  "scalings": 0.445,
-                  "conditional": {
-                    "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "43.5975%",
               "level": 7,
-              "value": "43.6%+48.4%",
               "components": [
                 {
-                  "scalings": 0.436,
+                  "scalings": 0.435975,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
-                  }
-                },
-                {
-                  "scalings": 0.484,
-                  "conditional": {
-                    "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "47.1238%",
               "level": 8,
-              "value": "47.1%+52.4%",
               "components": [
                 {
-                  "scalings": 0.47100000000000003,
+                  "scalings": 0.471238,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
-                  }
-                },
-                {
-                  "scalings": 0.524,
-                  "conditional": {
-                    "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "50.6501%",
               "level": 9,
-              "value": "50.6%+56.3%",
               "components": [
                 {
-                  "scalings": 0.506,
+                  "scalings": 0.506501,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
-                  }
-                },
-                {
-                  "scalings": 0.563,
-                  "conditional": {
-                    "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "54.4969%",
               "level": 10,
-              "value": "54.5%+60.6%",
               "components": [
                 {
-                  "scalings": 0.545,
+                  "scalings": 0.544969,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
-                },
+                }
+              ]
+            },
+            {
+              "value": "58.3437%",
+              "level": 11,
+              "components": [
                 {
-                  "scalings": 0.606,
+                  "scalings": 0.583437,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "62.1906%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 0.621906,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "66.0374%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 0.660374,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "69.8843%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 0.698843,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "73.7311%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 0.737311,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "2-Hit DMG (2)",
+          "damageType": "PHYSICAL",
+          "target": "normal_attack",
+          "power": [
+            {
+              "value": "30.6323%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 0.306323,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "33.1257%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 0.331257,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "35.619%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 0.35619,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "39.1809%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 0.391809,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "41.6742%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 0.416742,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "44.5238%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 0.445238,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "48.4418%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 0.484418,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "52.3599%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 0.523599,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "56.278%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 0.56278,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "60.5523%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 0.605523,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "64.8266%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 0.648266,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "69.1009%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 0.691009,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "73.3751%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 0.733751,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "77.6494%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 0.776494,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "81.9237%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 0.819237,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
                   }
                 }
               ]
@@ -367,131 +629,196 @@
           "target": "normal_attack",
           "power": [
             {
+              "value": "70.4271%",
               "level": 1,
-              "value": "70.4%",
               "components": [
                 {
-                  "scalings": 0.7040000000000001,
+                  "scalings": 0.704271,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "76.1596%",
               "level": 2,
-              "value": "76.2%",
               "components": [
                 {
-                  "scalings": 0.762,
+                  "scalings": 0.761596,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "81.892%",
               "level": 3,
-              "value": "81.9%",
               "components": [
                 {
-                  "scalings": 0.8190000000000001,
+                  "scalings": 0.81892,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "90.0812%",
               "level": 4,
-              "value": "90.1%",
               "components": [
                 {
-                  "scalings": 0.9009999999999999,
+                  "scalings": 0.900812,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "95.8136%",
               "level": 5,
-              "value": "95.8%",
               "components": [
                 {
-                  "scalings": 0.958,
+                  "scalings": 0.958136,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "102.365%",
               "level": 6,
-              "value": "102.4%",
               "components": [
                 {
-                  "scalings": 1.024,
+                  "scalings": 1.02365,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "111.3731%",
               "level": 7,
-              "value": "111.4%",
               "components": [
                 {
-                  "scalings": 1.114,
+                  "scalings": 1.113731,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "120.3812%",
               "level": 8,
-              "value": "120.4%",
               "components": [
                 {
-                  "scalings": 1.204,
+                  "scalings": 1.203812,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "129.3894%",
               "level": 9,
-              "value": "129.4%",
               "components": [
                 {
-                  "scalings": 1.294,
+                  "scalings": 1.293894,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "139.2164%",
               "level": 10,
-              "value": "139.2%",
               "components": [
                 {
-                  "scalings": 1.392,
+                  "scalings": 1.392164,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "149.0434%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.490434,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "158.8705%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.588705,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "168.6975%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.686975,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "178.5246%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.785246,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "188.3516%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 1.883516,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
                   }
                 }
               ]
@@ -504,131 +831,196 @@
           "target": "normal_attack",
           "power": [
             {
+              "value": "77.4361%",
               "level": 1,
-              "value": "77.4%",
               "components": [
                 {
-                  "scalings": 0.774,
+                  "scalings": 0.774361,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "83.7391%",
               "level": 2,
-              "value": "83.7%",
               "components": [
                 {
-                  "scalings": 0.8370000000000001,
+                  "scalings": 0.837391,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "90.042%",
               "level": 3,
-              "value": "90%",
               "components": [
                 {
-                  "scalings": 0.9,
+                  "scalings": 0.90042,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "99.0462%",
               "level": 4,
-              "value": "99%",
               "components": [
                 {
-                  "scalings": 0.99,
+                  "scalings": 0.990462,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "105.3491%",
               "level": 5,
-              "value": "105.3%",
               "components": [
                 {
-                  "scalings": 1.053,
+                  "scalings": 1.053491,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "112.5525%",
               "level": 6,
-              "value": "112.6%",
               "components": [
                 {
-                  "scalings": 1.126,
+                  "scalings": 1.125525,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "122.4571%",
               "level": 7,
-              "value": "122.5%",
               "components": [
                 {
-                  "scalings": 1.225,
+                  "scalings": 1.224571,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "132.3617%",
               "level": 8,
-              "value": "132.4%",
               "components": [
                 {
-                  "scalings": 1.324,
+                  "scalings": 1.323617,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "142.2664%",
               "level": 9,
-              "value": "142.3%",
               "components": [
                 {
-                  "scalings": 1.423,
+                  "scalings": 1.422664,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "153.0714%",
               "level": 10,
-              "value": "153.1%",
               "components": [
                 {
-                  "scalings": 1.531,
+                  "scalings": 1.530714,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "163.8764%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.638764,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "174.6815%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.746815,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "185.4865%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.854865,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "196.2916%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.962916,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "207.0966%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 2.070966,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
                   }
                 }
               ]
@@ -641,131 +1033,196 @@
           "target": "charged_attack",
           "power": [
             {
+              "value": "112.66%",
               "level": 1,
-              "value": "112.7%",
               "components": [
                 {
-                  "scalings": 1.127,
+                  "scalings": 1.1266,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "121.83%",
               "level": 2,
-              "value": "121.8%",
               "components": [
                 {
-                  "scalings": 1.218,
+                  "scalings": 1.2183,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
-              "level": 3,
               "value": "131%",
+              "level": 3,
               "components": [
                 {
                   "scalings": 1.31,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
-              "level": 4,
               "value": "144.1%",
+              "level": 4,
               "components": [
                 {
-                  "scalings": 1.4409999999999998,
+                  "scalings": 1.441,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "153.27%",
               "level": 5,
-              "value": "153.3%",
               "components": [
                 {
-                  "scalings": 1.5330000000000001,
+                  "scalings": 1.5327,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "163.75%",
               "level": 6,
-              "value": "163.8%",
               "components": [
                 {
-                  "scalings": 1.6380000000000001,
+                  "scalings": 1.6375,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "178.16%",
               "level": 7,
-              "value": "178.2%",
               "components": [
                 {
-                  "scalings": 1.7819999999999998,
+                  "scalings": 1.7816,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "192.57%",
               "level": 8,
-              "value": "192.6%",
               "components": [
                 {
-                  "scalings": 1.926,
+                  "scalings": 1.9257,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "206.98%",
               "level": 9,
-              "value": "207%",
               "components": [
                 {
-                  "scalings": 2.07,
+                  "scalings": 2.0698,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
-              "level": 10,
               "value": "222.7%",
+              "level": 10,
               "components": [
                 {
                   "scalings": 2.227,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "238.42%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 2.3842,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "254.14%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 2.5414,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "269.86%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 2.6986,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "285.58%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 2.8558,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "301.3%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 3.013,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
                   }
                 }
               ]
@@ -776,44 +1233,64 @@
           "name": "Charged Attack Stamina Cost",
           "power": [
             {
-              "level": 1,
-              "value": "25"
+              "value": "25",
+              "level": 1
             },
             {
-              "level": 2,
-              "value": "25"
+              "value": "25",
+              "level": 2
             },
             {
-              "level": 3,
-              "value": "25"
+              "value": "25",
+              "level": 3
             },
             {
-              "level": 4,
-              "value": "25"
+              "value": "25",
+              "level": 4
             },
             {
-              "level": 5,
-              "value": "25"
+              "value": "25",
+              "level": 5
             },
             {
-              "level": 6,
-              "value": "25"
+              "value": "25",
+              "level": 6
             },
             {
-              "level": 7,
-              "value": "25"
+              "value": "25",
+              "level": 7
             },
             {
-              "level": 8,
-              "value": "25"
+              "value": "25",
+              "level": 8
             },
             {
-              "level": 9,
-              "value": "25"
+              "value": "25",
+              "level": 9
             },
             {
-              "level": 10,
-              "value": "25"
+              "value": "25",
+              "level": 10
+            },
+            {
+              "value": "25",
+              "level": 11
+            },
+            {
+              "value": "25",
+              "level": 12
+            },
+            {
+              "value": "25",
+              "level": 13
+            },
+            {
+              "value": "25",
+              "level": 14
+            },
+            {
+              "value": "25",
+              "level": 15
             }
           ]
         },
@@ -823,131 +1300,196 @@
           "target": "plunging_attack",
           "power": [
             {
+              "value": "63.9324%",
               "level": 1,
-              "value": "63.9%",
               "components": [
                 {
-                  "scalings": 0.639,
+                  "scalings": 0.639324,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "69.1362%",
               "level": 2,
-              "value": "69.1%",
               "components": [
                 {
-                  "scalings": 0.691,
+                  "scalings": 0.691362,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "74.34%",
               "level": 3,
-              "value": "74.3%",
               "components": [
                 {
-                  "scalings": 0.743,
+                  "scalings": 0.7434,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "81.774%",
               "level": 4,
-              "value": "81.8%",
               "components": [
                 {
-                  "scalings": 0.818,
+                  "scalings": 0.81774,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "86.9778%",
               "level": 5,
-              "value": "87%",
               "components": [
                 {
-                  "scalings": 0.87,
+                  "scalings": 0.869778,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "92.925%",
               "level": 6,
-              "value": "92.9%",
               "components": [
                 {
-                  "scalings": 0.929,
+                  "scalings": 0.92925,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "101.1024%",
               "level": 7,
-              "value": "101.1%",
               "components": [
                 {
-                  "scalings": 1.011,
+                  "scalings": 1.011024,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "109.2798%",
               "level": 8,
-              "value": "109.3%",
               "components": [
                 {
-                  "scalings": 1.093,
+                  "scalings": 1.092798,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "117.4572%",
               "level": 9,
-              "value": "117.5%",
               "components": [
                 {
-                  "scalings": 1.175,
+                  "scalings": 1.174572,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "126.378%",
               "level": 10,
-              "value": "126.4%",
               "components": [
                 {
-                  "scalings": 1.264,
+                  "scalings": 1.26378,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "135.2988%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.352988,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "144.2196%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.442196,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "153.1404%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.531404,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "162.0612%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.620612,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "170.982%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 1.70982,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
                   }
                 }
               ]
@@ -960,131 +1502,196 @@
           "target": "plunging_attack",
           "power": [
             {
+              "value": "127.8377%",
               "level": 1,
-              "value": "128%",
               "components": [
                 {
-                  "scalings": 1.28,
+                  "scalings": 1.278377,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "138.2431%",
               "level": 2,
-              "value": "138%",
               "components": [
                 {
-                  "scalings": 1.38,
+                  "scalings": 1.382431,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "148.6485%",
               "level": 3,
-              "value": "149%",
               "components": [
                 {
-                  "scalings": 1.49,
+                  "scalings": 1.486485,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "163.5134%",
               "level": 4,
-              "value": "164%",
               "components": [
                 {
-                  "scalings": 1.64,
+                  "scalings": 1.635134,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "173.9187%",
               "level": 5,
-              "value": "174%",
               "components": [
                 {
-                  "scalings": 1.74,
+                  "scalings": 1.739187,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "185.8106%",
               "level": 6,
-              "value": "186%",
               "components": [
                 {
-                  "scalings": 1.86,
+                  "scalings": 1.858106,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "202.162%",
               "level": 7,
-              "value": "202%",
               "components": [
                 {
-                  "scalings": 2.02,
+                  "scalings": 2.02162,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "218.5133%",
               "level": 8,
-              "value": "219%",
               "components": [
                 {
-                  "scalings": 2.19,
+                  "scalings": 2.185133,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "234.8646%",
               "level": 9,
-              "value": "235%",
               "components": [
                 {
-                  "scalings": 2.35,
+                  "scalings": 2.348646,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "252.7025%",
               "level": 10,
-              "value": "253%",
               "components": [
                 {
-                  "scalings": 2.53,
+                  "scalings": 2.527025,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "270.5403%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 2.705403,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "288.3781%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 2.883781,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "306.2159%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 3.062159,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "324.0537%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 3.240537,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "341.8915%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 3.418915,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
                   }
                 }
               ]
@@ -1097,131 +1704,196 @@
           "target": "plunging_attack",
           "power": [
             {
+              "value": "159.6762%",
               "level": 1,
-              "value": "160%",
               "components": [
                 {
-                  "scalings": 1.6,
+                  "scalings": 1.596762,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "172.6731%",
               "level": 2,
-              "value": "173%",
               "components": [
                 {
-                  "scalings": 1.73,
+                  "scalings": 1.726731,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "185.67%",
               "level": 3,
-              "value": "186%",
               "components": [
                 {
-                  "scalings": 1.86,
+                  "scalings": 1.8567,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "204.237%",
               "level": 4,
-              "value": "204%",
               "components": [
                 {
-                  "scalings": 2.04,
+                  "scalings": 2.04237,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "217.2339%",
               "level": 5,
-              "value": "217%",
               "components": [
                 {
-                  "scalings": 2.17,
+                  "scalings": 2.172339,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "232.0875%",
               "level": 6,
-              "value": "232%",
               "components": [
                 {
-                  "scalings": 2.32,
+                  "scalings": 2.320875,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "252.5112%",
               "level": 7,
-              "value": "253%",
               "components": [
                 {
-                  "scalings": 2.53,
+                  "scalings": 2.525112,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "272.9349%",
               "level": 8,
-              "value": "273%",
               "components": [
                 {
-                  "scalings": 2.73,
+                  "scalings": 2.729349,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "293.3586%",
               "level": 9,
-              "value": "293%",
               "components": [
                 {
-                  "scalings": 2.93,
+                  "scalings": 2.933586,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
                   }
                 }
               ]
             },
             {
+              "value": "315.639%",
               "level": 10,
-              "value": "316%",
               "components": [
                 {
-                  "scalings": 3.16,
+                  "scalings": 3.15639,
                   "conditional": {
                     "origin": "character",
-                    "attribute": "def"
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "337.9194%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 3.379194,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "360.1998%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 3.601998,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "382.4802%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 3.824802,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "404.7606%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 4.047606,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "427.041%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 4.27041,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
                   }
                 }
               ]
@@ -1234,19 +1906,19 @@
     {
       "name": "Go, Go Turbo Twirly!",
       "unlock": "Elemental Skill",
-      "description": "Fight alongside the turbo trusty Turbo Twirly!\nSummons Turbo Twirly. When the skill is Held and released, Kachina will summon and ride Turbo Twirly.\nAfter the Skill is used, Kachina will gain 60 Nightsoul points and enter the Nightsoul's Blessing state.\n\nNightsoul's Blessing: Kachina\nTurbo Twirly's various actions consume Kachina's Nightsoul points.\nThe Nightsoul's Blessing state will end when these points have been depleted.\n\nTurbo Twirly\nCan exist independently or be ridden and operated by Kachina. When Turbo Twirly is present, Kachina's Elemental Skill, 'Go, Go Turbo Twirly!', will change to an option to Mount/Dismount Turbo Twirly.\nWhen present independent of Kachina, it will slam the ground at intervals, dealing Nightsoul-aligned AoE Geo DMG based on Kachina's DEF.\nWhen Kachina is riding Turbo Twirly, she can control it to move and climb swiftly, and use Normal Attacks to slam the ground, dealing Nightsoul-aligned AoE Geo DMG based on Kachina's DEF.\n\nTurbo Twirly will disappear once Kachina's Nightsoul's Blessing state ends, and it is considered a Geo Construct. 1 Turbo Twirly can exist on the field at any one time.",
+      "description": "Fight alongside the turbo trusty Turbo Twirly!\nSummons Turbo Twirly. When the skill is Held and released, Kachina will summon and ride Turbo Twirly.\nAfter the Skill is used, Kachina will gain 60 Nightsoul points and enter the Nightsoul's Blessing state.\n\nNightsoul's Blessing: Kachina\nTurbo Twirly's various actions consume Kachina's Nightsoul points.\nThe Nightsoul's Blessing state will end when these points have been depleted.\n\nTurbo Twirly\nCan exist independently or be ridden and operated by Kachina. When Turbo Twirly is present, Kachina's Elemental Skill, \"Go, Go Turbo Twirly!\", will change to an option to Mount/Dismount Turbo Twirly.\n·When present independent of Kachina, it will slam the ground at intervals, dealing Nightsoul-aligned AoE Geo DMG based on Kachina's DEF.\n·When Kachina is riding Turbo Twirly, she can control it to move and climb swiftly, and use Normal Attacks to slam the ground, dealing Nightsoul-aligned AoE Geo DMG based on Kachina's DEF.\n\nTurbo Twirly will disappear once Kachina's Nightsoul's Blessing state ends, and it is considered a Geo Construct. Only 1 Turbo Twirly created by Kachina herself can exist on the field at any one time.\n\nTurbo Twirly only looks like a top — it is, in fact, a drill that can split even the strongest rock asunder!",
       "upgrades": [
         {
-          "name": "Turbo Twirly Mounted DMG (%DEF)",
+          "name": "Turbo Twirly Mounted DMG",
           "damageType": "GEO",
           "target": "elemental_skill",
           "power": [
             {
+              "value": "87.76% DEF",
               "level": 1,
-              "value": "87.8%",
               "components": [
                 {
-                  "scalings": 0.878,
+                  "scalings": 0.8776,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1255,11 +1927,11 @@
               ]
             },
             {
+              "value": "94.342% DEF",
               "level": 2,
-              "value": "94.3%",
               "components": [
                 {
-                  "scalings": 0.943,
+                  "scalings": 0.94342,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1268,11 +1940,11 @@
               ]
             },
             {
+              "value": "100.924% DEF",
               "level": 3,
-              "value": "100.9%",
               "components": [
                 {
-                  "scalings": 1.0090000000000001,
+                  "scalings": 1.00924,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1281,8 +1953,8 @@
               ]
             },
             {
+              "value": "109.7% DEF",
               "level": 4,
-              "value": "109.7%",
               "components": [
                 {
                   "scalings": 1.097,
@@ -1294,11 +1966,11 @@
               ]
             },
             {
+              "value": "116.282% DEF",
               "level": 5,
-              "value": "116.3%",
               "components": [
                 {
-                  "scalings": 1.163,
+                  "scalings": 1.16282,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1307,11 +1979,11 @@
               ]
             },
             {
+              "value": "122.864% DEF",
               "level": 6,
-              "value": "122.9%",
               "components": [
                 {
-                  "scalings": 1.229,
+                  "scalings": 1.22864,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1320,11 +1992,11 @@
               ]
             },
             {
+              "value": "131.64% DEF",
               "level": 7,
-              "value": "131.6%",
               "components": [
                 {
-                  "scalings": 1.3159999999999998,
+                  "scalings": 1.3164,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1333,11 +2005,11 @@
               ]
             },
             {
+              "value": "140.416% DEF",
               "level": 8,
-              "value": "140.4%",
               "components": [
                 {
-                  "scalings": 1.4040000000000001,
+                  "scalings": 1.40416,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1346,11 +2018,11 @@
               ]
             },
             {
+              "value": "149.192% DEF",
               "level": 9,
-              "value": "149.2%",
               "components": [
                 {
-                  "scalings": 1.492,
+                  "scalings": 1.49192,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1359,11 +2031,76 @@
               ]
             },
             {
+              "value": "157.968% DEF",
               "level": 10,
-              "value": "158%",
               "components": [
                 {
-                  "scalings": 1.58,
+                  "scalings": 1.57968,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "166.744% DEF",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.66744,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "175.52% DEF",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.7552,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "186.49% DEF",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.8649,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "197.46% DEF",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.9746,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "208.43% DEF",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 2.0843,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1374,16 +2111,16 @@
           ]
         },
         {
-          "name": "Turbo Twirly Independent DMG (%DEF)",
+          "name": "Turbo Twirly Independent DMG",
           "damageType": "GEO",
           "target": "elemental_skill",
           "power": [
             {
+              "value": "63.76% DEF",
               "level": 1,
-              "value": "63.8%",
               "components": [
                 {
-                  "scalings": 0.638,
+                  "scalings": 0.6376,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1392,11 +2129,11 @@
               ]
             },
             {
+              "value": "68.542% DEF",
               "level": 2,
-              "value": "68.5%",
               "components": [
                 {
-                  "scalings": 0.685,
+                  "scalings": 0.68542,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1405,11 +2142,11 @@
               ]
             },
             {
+              "value": "73.324% DEF",
               "level": 3,
-              "value": "73.3%",
               "components": [
                 {
-                  "scalings": 0.733,
+                  "scalings": 0.73324,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1418,8 +2155,8 @@
               ]
             },
             {
+              "value": "79.7% DEF",
               "level": 4,
-              "value": "79.7%",
               "components": [
                 {
                   "scalings": 0.797,
@@ -1431,11 +2168,11 @@
               ]
             },
             {
+              "value": "84.482% DEF",
               "level": 5,
-              "value": "84.5%",
               "components": [
                 {
-                  "scalings": 0.845,
+                  "scalings": 0.84482,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1444,11 +2181,11 @@
               ]
             },
             {
+              "value": "89.264% DEF",
               "level": 6,
-              "value": "89.3%",
               "components": [
                 {
-                  "scalings": 0.893,
+                  "scalings": 0.89264,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1457,11 +2194,11 @@
               ]
             },
             {
+              "value": "95.64% DEF",
               "level": 7,
-              "value": "95.6%",
               "components": [
                 {
-                  "scalings": 0.956,
+                  "scalings": 0.9564,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1470,11 +2207,11 @@
               ]
             },
             {
+              "value": "102.016% DEF",
               "level": 8,
-              "value": "102%",
               "components": [
                 {
-                  "scalings": 1.02,
+                  "scalings": 1.02016,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1483,11 +2220,11 @@
               ]
             },
             {
+              "value": "108.392% DEF",
               "level": 9,
-              "value": "108.4%",
               "components": [
                 {
-                  "scalings": 1.084,
+                  "scalings": 1.08392,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1496,11 +2233,76 @@
               ]
             },
             {
+              "value": "114.768% DEF",
               "level": 10,
-              "value": "114.8%",
               "components": [
                 {
-                  "scalings": 1.148,
+                  "scalings": 1.14768,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "121.144% DEF",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.21144,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "127.52% DEF",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.2752,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "135.49% DEF",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.3549,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "143.46% DEF",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.4346,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "151.43% DEF",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 1.5143,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1514,44 +2316,64 @@
           "name": "Nightsoul Point Limit",
           "power": [
             {
-              "level": 1,
-              "value": "60"
+              "value": "60",
+              "level": 1
             },
             {
-              "level": 2,
-              "value": "60"
+              "value": "60",
+              "level": 2
             },
             {
-              "level": 3,
-              "value": "60"
+              "value": "60",
+              "level": 3
             },
             {
-              "level": 4,
-              "value": "60"
+              "value": "60",
+              "level": 4
             },
             {
-              "level": 5,
-              "value": "60"
+              "value": "60",
+              "level": 5
             },
             {
-              "level": 6,
-              "value": "60"
+              "value": "60",
+              "level": 6
             },
             {
-              "level": 7,
-              "value": "60"
+              "value": "60",
+              "level": 7
             },
             {
-              "level": 8,
-              "value": "60"
+              "value": "60",
+              "level": 8
             },
             {
-              "level": 9,
-              "value": "60"
+              "value": "60",
+              "level": 9
             },
             {
-              "level": 10,
-              "value": "60"
+              "value": "60",
+              "level": 10
+            },
+            {
+              "value": "60",
+              "level": 11
+            },
+            {
+              "value": "60",
+              "level": 12
+            },
+            {
+              "value": "60",
+              "level": 13
+            },
+            {
+              "value": "60",
+              "level": 14
+            },
+            {
+              "value": "60",
+              "level": 15
             }
           ]
         },
@@ -1559,44 +2381,64 @@
           "name": "CD",
           "power": [
             {
-              "level": 1,
-              "value": "20s"
+              "value": "20s",
+              "level": 1
             },
             {
-              "level": 2,
-              "value": "20s"
+              "value": "20s",
+              "level": 2
             },
             {
-              "level": 3,
-              "value": "20s"
+              "value": "20s",
+              "level": 3
             },
             {
-              "level": 4,
-              "value": "20s"
+              "value": "20s",
+              "level": 4
             },
             {
-              "level": 5,
-              "value": "20s"
+              "value": "20s",
+              "level": 5
             },
             {
-              "level": 6,
-              "value": "20s"
+              "value": "20s",
+              "level": 6
             },
             {
-              "level": 7,
-              "value": "20s"
+              "value": "20s",
+              "level": 7
             },
             {
-              "level": 8,
-              "value": "20s"
+              "value": "20s",
+              "level": 8
             },
             {
-              "level": 9,
-              "value": "20s"
+              "value": "20s",
+              "level": 9
             },
             {
-              "level": 10,
-              "value": "20s"
+              "value": "20s",
+              "level": 10
+            },
+            {
+              "value": "20s",
+              "level": 11
+            },
+            {
+              "value": "20s",
+              "level": 12
+            },
+            {
+              "value": "20s",
+              "level": 13
+            },
+            {
+              "value": "20s",
+              "level": 14
+            },
+            {
+              "value": "20s",
+              "level": 15
             }
           ]
         }
@@ -1606,19 +2448,19 @@
     {
       "name": "Time to Get Serious!",
       "unlock": "Elemental Burst",
-      "description": "Striking the ground, Kachina deals AoE Geo DMG based on her DEF and creates a Turbo Drill Field.\nThe Field increases Turbo Twirly's attack AoE and its movement speed when Kachina is riding it.\n\nIf Kachina's own Turbo Twirly is present when this is used, Turbo Twirly will be summoned to her side.",
+      "description": "Striking the ground, Kachina deals AoE Geo DMG based on her DEF and creates a Turbo Drill Field.\nThe Field increases Turbo Twirly's attack AoE and its Movement SPD when Kachina is riding it.\n\nIf Kachina's own Turbo Twirly is present when this is used, the Turbo Twirly will be summoned to her side.\n\nJust as nervous performers might imagine audience members as wooden puppets, Kachina imagines that her opponents are the loveliest of gem-bearing ores — the kind you'd be proud to bring home and hoard.",
       "upgrades": [
         {
-          "name": "Skill DMG (%DEF)",
+          "name": "Skill DMG",
           "damageType": "GEO",
           "target": "elemental_burst",
           "power": [
             {
+              "value": "380.5672% DEF",
               "level": 1,
-              "value": "380.6%",
               "components": [
                 {
-                  "scalings": 3.806,
+                  "scalings": 3.805672,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1627,11 +2469,11 @@
               ]
             },
             {
+              "value": "413.66% DEF",
               "level": 2,
-              "value": "413.7%",
               "components": [
                 {
-                  "scalings": 4.137,
+                  "scalings": 4.1366,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1640,11 +2482,11 @@
               ]
             },
             {
+              "value": "442.52% DEF",
               "level": 3,
-              "value": "442.5%",
               "components": [
                 {
-                  "scalings": 4.425,
+                  "scalings": 4.4252,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1653,8 +2495,8 @@
               ]
             },
             {
+              "value": "481% DEF",
               "level": 4,
-              "value": "481%",
               "components": [
                 {
                   "scalings": 4.81,
@@ -1666,11 +2508,11 @@
               ]
             },
             {
+              "value": "509.86% DEF",
               "level": 5,
-              "value": "509.9%",
               "components": [
                 {
-                  "scalings": 5.099,
+                  "scalings": 5.0986,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1679,11 +2521,11 @@
               ]
             },
             {
+              "value": "538.72% DEF",
               "level": 6,
-              "value": "538.7%",
               "components": [
                 {
-                  "scalings": 5.3870000000000005,
+                  "scalings": 5.3872,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1692,8 +2534,8 @@
               ]
             },
             {
+              "value": "577.2% DEF",
               "level": 7,
-              "value": "577.2%",
               "components": [
                 {
                   "scalings": 5.772,
@@ -1705,11 +2547,11 @@
               ]
             },
             {
+              "value": "615.68% DEF",
               "level": 8,
-              "value": "615.7%",
               "components": [
                 {
-                  "scalings": 6.157,
+                  "scalings": 6.1568,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1718,11 +2560,11 @@
               ]
             },
             {
+              "value": "654.16% DEF",
               "level": 9,
-              "value": "654.2%",
               "components": [
                 {
-                  "scalings": 6.542000000000001,
+                  "scalings": 6.5416,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1731,11 +2573,76 @@
               ]
             },
             {
+              "value": "692.64% DEF",
               "level": 10,
-              "value": "692.6%",
               "components": [
                 {
-                  "scalings": 6.926,
+                  "scalings": 6.9264,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "731.12% DEF",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 7.3112,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "769.6% DEF",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 7.696,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "817.7% DEF",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 8.177,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "865.8% DEF",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 8.658,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "def"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "913.9% DEF",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 9.139,
                   "conditional": {
                     "origin": "character",
                     "attribute": "def"
@@ -1749,44 +2656,64 @@
           "name": "Field Duration",
           "power": [
             {
-              "level": 1,
-              "value": "12s"
+              "value": "12s",
+              "level": 1
             },
             {
-              "level": 2,
-              "value": "12s"
+              "value": "12s",
+              "level": 2
             },
             {
-              "level": 3,
-              "value": "12s"
+              "value": "12s",
+              "level": 3
             },
             {
-              "level": 4,
-              "value": "12s"
+              "value": "12s",
+              "level": 4
             },
             {
-              "level": 5,
-              "value": "12s"
+              "value": "12s",
+              "level": 5
             },
             {
-              "level": 6,
-              "value": "12s"
+              "value": "12s",
+              "level": 6
             },
             {
-              "level": 7,
-              "value": "12s"
+              "value": "12s",
+              "level": 7
             },
             {
-              "level": 8,
-              "value": "12s"
+              "value": "12s",
+              "level": 8
             },
             {
-              "level": 9,
-              "value": "12s"
+              "value": "12s",
+              "level": 9
             },
             {
-              "level": 10,
-              "value": "12s"
+              "value": "12s",
+              "level": 10
+            },
+            {
+              "value": "12s",
+              "level": 11
+            },
+            {
+              "value": "12s",
+              "level": 12
+            },
+            {
+              "value": "12s",
+              "level": 13
+            },
+            {
+              "value": "12s",
+              "level": 14
+            },
+            {
+              "value": "12s",
+              "level": 15
             }
           ]
         },
@@ -1794,44 +2721,64 @@
           "name": "CD",
           "power": [
             {
-              "level": 1,
-              "value": "18s"
+              "value": "18s",
+              "level": 1
             },
             {
-              "level": 2,
-              "value": "18s"
+              "value": "18s",
+              "level": 2
             },
             {
-              "level": 3,
-              "value": "18s"
+              "value": "18s",
+              "level": 3
             },
             {
-              "level": 4,
-              "value": "18s"
+              "value": "18s",
+              "level": 4
             },
             {
-              "level": 5,
-              "value": "18s"
+              "value": "18s",
+              "level": 5
             },
             {
-              "level": 6,
-              "value": "18s"
+              "value": "18s",
+              "level": 6
             },
             {
-              "level": 7,
-              "value": "18s"
+              "value": "18s",
+              "level": 7
             },
             {
-              "level": 8,
-              "value": "18s"
+              "value": "18s",
+              "level": 8
             },
             {
-              "level": 9,
-              "value": "18s"
+              "value": "18s",
+              "level": 9
             },
             {
-              "level": 10,
-              "value": "18s"
+              "value": "18s",
+              "level": 10
+            },
+            {
+              "value": "18s",
+              "level": 11
+            },
+            {
+              "value": "18s",
+              "level": 12
+            },
+            {
+              "value": "18s",
+              "level": 13
+            },
+            {
+              "value": "18s",
+              "level": 14
+            },
+            {
+              "value": "18s",
+              "level": 15
             }
           ]
         },
@@ -1839,44 +2786,64 @@
           "name": "Energy Cost",
           "power": [
             {
-              "level": 1,
-              "value": "70"
+              "value": "70",
+              "level": 1
             },
             {
-              "level": 2,
-              "value": "70"
+              "value": "70",
+              "level": 2
             },
             {
-              "level": 3,
-              "value": "70"
+              "value": "70",
+              "level": 3
             },
             {
-              "level": 4,
-              "value": "70"
+              "value": "70",
+              "level": 4
             },
             {
-              "level": 5,
-              "value": "70"
+              "value": "70",
+              "level": 5
             },
             {
-              "level": 6,
-              "value": "70"
+              "value": "70",
+              "level": 6
             },
             {
-              "level": 7,
-              "value": "70"
+              "value": "70",
+              "level": 7
             },
             {
-              "level": 8,
-              "value": "70"
+              "value": "70",
+              "level": 8
             },
             {
-              "level": 9,
-              "value": "70"
+              "value": "70",
+              "level": 9
             },
             {
-              "level": 10,
-              "value": "70"
+              "value": "70",
+              "level": 10
+            },
+            {
+              "value": "70",
+              "level": 11
+            },
+            {
+              "value": "70",
+              "level": 12
+            },
+            {
+              "value": "70",
+              "level": 13
+            },
+            {
+              "value": "70",
+              "level": 14
+            },
+            {
+              "value": "70",
+              "level": 15
             }
           ]
         }
@@ -1888,17 +2855,15 @@
     {
       "name": "Mountain Echoes",
       "unlock": "Unlocked at Ascension 1",
-      "description": "When nearby party members trigger a Nightsoul Burst, Kachina's Geo DMG Bonus increases by 20% for 12s.",
+      "description": "After nearby party members trigger a Nightsoul Burst, Kachina's Geo DMG Bonus increases by 20% for 12s.",
       "level": 1,
       "modifiers": [
         {
-          "label": "Mountain Echoes",
-          "type": "dmg_percent",
-          "values": [
-            0.2
-          ],
-          "bonus": true,
-          "element": "GEO"
+          "label": "After nearby party members trigger a Nightsoul Burst — Kachina Geo DMG Bonus for 12s",
+          "type": "elemental_dmg_percent",
+          "element": "GEO",
+          "values": [0.2],
+          "bonus": true
         }
       ]
     },
@@ -1909,23 +2874,21 @@
       "level": 4,
       "modifiers": [
         {
-          "label": "The Weight of Stone",
+          "label": "Turbo Twirly DMG increase based on Kachina's DEF (Elemental Skill hits)",
           "type": "dmg_percent",
-          "values": [
-            0.2
-          ],
-          "bonus": true,
+          "target": "elemental_skill",
+          "values": [0.2],
           "conditional": {
             "origin": "character",
             "attribute": "def"
           },
-          "target": "elemental_skill"
+          "bonus": true
         }
       ]
     },
     {
-      "name": "Heart of Unity",
-      "unlock": "Night Realm's Gift Passive",
+      "name": "Night Realm's Gift: Heart of Unity",
+      "unlock": "Unlocked Automatically",
       "description": "After her Nightsoul points are depleted, Kachina will switch to consuming Phlogiston to maintain her Nightsoul's Blessing.\nWhile in an area with Phlogiston Mechanics within Natlan, she can use Nightsoul Transmission: Kachina. When the active character is currently sprinting, climbing, in a movement mode caused by certain Talents, or at a certain height in the air, the following will trigger when switching to Kachina: Kachina will enter the Nightsoul's Blessing state and ride Turbo Twirly when taking the field while gaining 30 Nightsoul points. Nightsoul Transmission can be triggered once every 10s by your own team.\n\nAdditionally, while in Natlan, Kachina will consume 90% less Stamina when climbing while riding Turbo Twirly.",
       "modifiers": []
     },
@@ -1940,18 +2903,16 @@
     {
       "name": "Shards Are Gems Too",
       "unlock": "Constellation Lv. 1",
-      "description": "When Kachina mounts or dismounts Turbo Twirly, she will absorb nearby Elemental Shards created by Crystallize.\nAdditionally, when a party member picks up such a Shard, 3 Energy will be restored to Kachina. Energy can be restored this way once every 5s.",
+      "description": "When Kachina mounts or dismounts Turbo Twirly, she will absorb nearby Elemental Shards created by Crystallize.\nAdditionally, when a party member picks up such a Shard, or triggers Lunar-Crystallize reactions, 3 Energy will be restored to Kachina. Energy can be restored this way once every 5s.",
       "level": 1,
-      "modifiers": [],
-      "changes": []
+      "modifiers": []
     },
     {
       "name": "Never Leave Home Without... Turbo Twirly",
       "unlock": "Constellation Lv. 2",
       "description": "When Kachina uses \"Time to Get Serious!\", she will regain 20 Nightsoul points. If there is no Turbo Twirly belonging to her on the field, she will enter Nightsoul's Blessing and summon one.",
       "level": 2,
-      "modifiers": [],
-      "changes": []
+      "modifiers": []
     },
     {
       "name": "Improved Stabilizer",
@@ -1972,8 +2933,14 @@
       "unlock": "Constellation Lv. 4",
       "description": "When there are 1/2/3/4 (or more) opponents within the Turbo Drill Field created by \"Time to Get Serious!\", the active character within the field gains 8%/12%/16%/20% increased DEF.",
       "level": 4,
-      "modifiers": [],
-      "changes": []
+      "modifiers": [
+        {
+          "label": "1/2/3/4+ opponents within Turbo Drill Field — active character DEF increase (select tier by opponent count; non-stacking)",
+          "type": "def_percent",
+          "values": [0.08, 0.12, 0.16, 0.2],
+          "bonus": true
+        }
+      ]
     },
     {
       "name": "All I've Collected Till Now",
@@ -1992,10 +2959,25 @@
     {
       "name": "This Time, I've Gotta Win",
       "unlock": "Constellation Lv. 6",
-      "description": "When your active character's shield is replaced or destroyed for any reason, Kachina will deal 200% of her DEF as AoE Geo DMG. This effect can be triggered once every 5s.",
+      "description": "When your active character's Shield is replaced or destroyed for any reason, Kachina will deal 200% of her DEF as AoE Geo DMG. This effect can be triggered once every 5s.",
       "level": 6,
       "modifiers": [],
-      "changes": []
+      "skills": [
+        {
+          "label": "This Time, I've Gotta Win (when active character's Shield is replaced or destroyed, once every 5s) — AoE Geo DMG based on Kachina's DEF",
+          "damageType": "GEO",
+          "scalings": [
+            {
+              "type": "def_percent",
+              "values": [2],
+              "conditional": {
+                "origin": "character",
+                "attribute": "def"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "vision_key": "GEO",
