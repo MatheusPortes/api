@@ -16,215 +16,1953 @@
     {
       "name": "Ataque Normal: Como Águas Paradas",
       "unlock": "Ataque Normal",
-      "description": "Ataque Normal\nBrande seu bastão, movendo as ondas dos mares para desferir até 3 golpes que causam Dano Hydro.\n\nFortalecimento de Ataque Carregado: Reprimenda Judicial\nAo carregar, Neuvillette reúne o poder do Mar Primordial e gradualmente forma a Insígnia da Arbitração. Nesse estado, Neuvillette pode se moder e mudar de direção, atraindo Gotas d'Água Primordial em uma certa AdE.\nCada Gota d'Água Primordial absorvida aumentará a velocidade de formação da Insígnia, e curará Neuvillette.\nQuando parar de carregar, se a Insígnia ainda não tiver sido formada, lançará um Ataque Carregado. Se já tiver se formado, lançará Ataque Carregado: justiça Igual.\n\nAtaque Carregado\nConsome uma certa quantidade de Stamina para atacar oponentes com um anel de água, causando Dano Hydro em AdE.\nAtaque Carregado: Justiça igual\nLança correntes que causam Dano Hydro em AdE continuamente contra todos os oponentes numa linha reta na sua frente.\nAtaque Carregado: Justiça Igual não consumirá Stamina e dura 3s.\nSe a Vida de Neuvillette estiver acima de 50%, perderá Vida continuamente enquanto estiver usando esse ataque.\n\nAtaque Imersivo\nReunido o poder do Hydro, Neuvillette mergulha em direção ao chão em pleno ar, infligindo dano a todos os inimigos em seu caminho. Causa Dano Hydro em AdE durante o impacto com o chão.\n\n",
+      "description": "Ataque Normal\nBrande seu bastão, movendo as ondas dos mares para desferir até 3 golpes que causam Dano Hydro.\n\nFortalecimento de Ataque Carregado: Reprimenda Judicial\nAo carregar, Neuvillette reúne o poder do Mar Primordial e gradualmente forma a Insígnia da Arbitração. Nesse estado, Neuvillette pode se mover e mudar de direção, atraindo Gotas d'Água Primordial em uma certa AdE.\nCada Gota d'Água Primordial absorvida aumentará a velocidade de formação da Insígnia, e curará Neuvillette.\nQuando parar de carregar, se a Insígnia ainda não tiver sido formada, lançará um Ataque Carregado. Se já tiver se formado, lançará Ataque Carregado: Justiça Igual.\n\nAtaque Carregado\nConsome uma certa quantidade de Stamina para atacar oponentes com um anel de água, causando Dano Hydro em AdE.\nAtaque Carregado: Justiça Igual\nLança correntes que causam Dano Hydro em AdE continuamente contra todos os oponentes numa linha reta na sua frente.\nAtaque Carregado: Justiça Igual não consumirá Stamina e dura 3s.\nSe a Vida de Neuvillette estiver acima de 50%, perderá Vida continuamente enquanto estiver usando esse ataque.\n\nAtaque Imersivo\nReunindo o poder do Hydro, Neuvillette mergulha em direção ao chão em pleno ar, infligindo dano a todos os inimigos em seu caminho. Causa Dano Hydro em AdE durante o impacto com o chão.",
       "upgrades": [
         {
-          "name": "Dano do 1° Golpe",
+          "name": "Dano do 1º Golpe",
+          "damageType": "HYDRO",
+          "target": "normal_attack",
           "power": [
-            { "value": "54.6%", "level": 1 },
-            { "value": "58.7%", "level": 2 },
-            { "value": "62.8%", "level": 3 },
-            { "value": "68.2%", "level": 4 },
-            { "value": "72.3%", "level": 5 },
-            { "value": "76.4%", "level": 6 },
-            { "value": "81.9%", "level": 7 },
-            { "value": "87.3%", "level": 8 },
-            { "value": "92.8%", "level": 9 },
-            { "value": "98.2%", "level": 10 },
-            { "value": "103.7%", "level": 11 },
-            { "value": "109.2%", "level": 12 },
-            { "value": "116.0%", "level": 13 },
-            { "value": "122.8%", "level": 14 }
+            {
+              "level": 1,
+              "value": "54.5768%",
+              "components": [
+                {
+                  "scalings": 0.545768,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "58.6701%",
+              "components": [
+                {
+                  "scalings": 0.586701,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "62.7633%",
+              "components": [
+                {
+                  "scalings": 0.627633,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "68.221%",
+              "components": [
+                {
+                  "scalings": 0.68221,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "72.3143%",
+              "components": [
+                {
+                  "scalings": 0.723143,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "76.4075%",
+              "components": [
+                {
+                  "scalings": 0.764075,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "81.8652%",
+              "components": [
+                {
+                  "scalings": 0.818652,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "87.3229%",
+              "components": [
+                {
+                  "scalings": 0.873229,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "92.7806%",
+              "components": [
+                {
+                  "scalings": 0.927806,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "98.2382%",
+              "components": [
+                {
+                  "scalings": 0.982382,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "103.6959%",
+              "components": [
+                {
+                  "scalings": 1.036959,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "109.1536%",
+              "components": [
+                {
+                  "scalings": 1.091536,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "115.9757%",
+              "components": [
+                {
+                  "scalings": 1.159757,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "122.7978%",
+              "components": [
+                {
+                  "scalings": 1.227978,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "129.6199%",
+              "components": [
+                {
+                  "scalings": 1.296199,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Dano do 2° Golpe",
+          "name": "Dano do 2º Golpe",
+          "damageType": "HYDRO",
+          "target": "normal_attack",
           "power": [
-            { "value": "46.2%", "level": 1 },
-            { "value": "49.7%", "level": 2 },
-            { "value": "53.2%", "level": 3 },
-            { "value": "57.8%", "level": 4 },
-            { "value": "61.3%", "level": 5 },
-            { "value": "64.7%", "level": 6 },
-            { "value": "69.4%", "level": 7 },
-            { "value": "74.0%", "level": 8 },
-            { "value": "78.6%", "level": 9 },
-            { "value": "83.2%", "level": 10 },
-            { "value": "87.9%", "level": 11 },
-            { "value": "92.5%", "level": 12 },
-            { "value": "98.3%", "level": 13 },
-            { "value": "104.1%", "level": 14 }
+            {
+              "level": 1,
+              "value": "46.2456%",
+              "components": [
+                {
+                  "scalings": 0.462456,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "49.714%",
+              "components": [
+                {
+                  "scalings": 0.49714,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "53.1824%",
+              "components": [
+                {
+                  "scalings": 0.531824,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "57.807%",
+              "components": [
+                {
+                  "scalings": 0.57807,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "61.2754%",
+              "components": [
+                {
+                  "scalings": 0.612754,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "64.7438%",
+              "components": [
+                {
+                  "scalings": 0.647438,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "69.3684%",
+              "components": [
+                {
+                  "scalings": 0.693684,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "73.993%",
+              "components": [
+                {
+                  "scalings": 0.73993,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "78.6175%",
+              "components": [
+                {
+                  "scalings": 0.786175,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "83.2421%",
+              "components": [
+                {
+                  "scalings": 0.832421,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "87.8666%",
+              "components": [
+                {
+                  "scalings": 0.878666,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "92.4912%",
+              "components": [
+                {
+                  "scalings": 0.924912,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "98.2719%",
+              "components": [
+                {
+                  "scalings": 0.982719,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "104.0526%",
+              "components": [
+                {
+                  "scalings": 1.040526,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "109.8333%",
+              "components": [
+                {
+                  "scalings": 1.098333,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Dano do 3° Golpe",
+          "name": "Dano do 3º Golpe",
+          "damageType": "HYDRO",
+          "target": "normal_attack",
           "power": [
-            { "value": "72.3%", "level": 1 },
-            { "value": "77.8%", "level": 2 },
-            { "value": "83.2%", "level": 3 },
-            { "value": "90.4%", "level": 4 },
-            { "value": "95.8%", "level": 5 },
-            { "value": "101.3%", "level": 6 },
-            { "value": "108.5%", "level": 7 },
-            { "value": "115.7%", "level": 8 },
-            { "value": "123.0%", "level": 9 },
-            { "value": "130.2%", "level": 10 },
-            { "value": "137.4%", "level": 11 },
-            { "value": "144.7%", "level": 12 },
-            { "value": "153.7%", "level": 13 },
-            { "value": "162.8%", "level": 14 }
+            {
+              "level": 1,
+              "value": "72.3376%",
+              "components": [
+                {
+                  "scalings": 0.723376,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "77.7629%",
+              "components": [
+                {
+                  "scalings": 0.777629,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "83.1882%",
+              "components": [
+                {
+                  "scalings": 0.831882,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "90.422%",
+              "components": [
+                {
+                  "scalings": 0.90422,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "95.8473%",
+              "components": [
+                {
+                  "scalings": 0.958473,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "101.2726%",
+              "components": [
+                {
+                  "scalings": 1.012726,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "108.5064%",
+              "components": [
+                {
+                  "scalings": 1.085064,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "115.7402%",
+              "components": [
+                {
+                  "scalings": 1.157402,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "122.9739%",
+              "components": [
+                {
+                  "scalings": 1.229739,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "130.2077%",
+              "components": [
+                {
+                  "scalings": 1.302077,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "137.4414%",
+              "components": [
+                {
+                  "scalings": 1.374414,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "144.6752%",
+              "components": [
+                {
+                  "scalings": 1.446752,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "153.7174%",
+              "components": [
+                {
+                  "scalings": 1.537174,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "162.7596%",
+              "components": [
+                {
+                  "scalings": 1.627596,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "171.8018%",
+              "components": [
+                {
+                  "scalings": 1.718018,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Dano de Ataque Carregado",
+          "damageType": "HYDRO",
+          "target": "charged_attack",
           "power": [
-            { "value": "136.8%", "level": 1 },
-            { "value": "147.1%", "level": 2 },
-            { "value": "157.3%", "level": 3 },
-            { "value": "171.0%", "level": 4 },
-            { "value": "181.3%", "level": 5 },
-            { "value": "191.5%", "level": 6 },
-            { "value": "205.2%", "level": 7 },
-            { "value": "218.9%", "level": 8 },
-            { "value": "232.6%", "level": 9 },
-            { "value": "246.2%", "level": 10 },
-            { "value": "259.9%", "level": 11 },
-            { "value": "273.6%", "level": 12 },
-            { "value": "290.7%", "level": 13 },
-            { "value": "307.8%", "level": 14 }
+            {
+              "level": 1,
+              "value": "136.8%",
+              "components": [
+                {
+                  "scalings": 1.368,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "147.06%",
+              "components": [
+                {
+                  "scalings": 1.4706,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "157.32%",
+              "components": [
+                {
+                  "scalings": 1.5732,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "171%",
+              "components": [
+                {
+                  "scalings": 1.71,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "181.26%",
+              "components": [
+                {
+                  "scalings": 1.8126,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "191.52%",
+              "components": [
+                {
+                  "scalings": 1.9152,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "205.2%",
+              "components": [
+                {
+                  "scalings": 2.052,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "218.88%",
+              "components": [
+                {
+                  "scalings": 2.1888,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "232.56%",
+              "components": [
+                {
+                  "scalings": 2.3256,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "246.24%",
+              "components": [
+                {
+                  "scalings": 2.4624,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "259.92%",
+              "components": [
+                {
+                  "scalings": 2.5992,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "273.6%",
+              "components": [
+                {
+                  "scalings": 2.736,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "290.7%",
+              "components": [
+                {
+                  "scalings": 2.907,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "307.8%",
+              "components": [
+                {
+                  "scalings": 3.078,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "324.9%",
+              "components": [
+                {
+                  "scalings": 3.249,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Consumo de Stamina do Ataque Carregado",
+          "name": "Consumo de Stamina de Ataque Carregado",
           "power": [
-            { "value": "50.0", "level": 1 },
-            { "value": "50.0", "level": 2 },
-            { "value": "50.0", "level": 3 },
-            { "value": "50.0", "level": 4 },
-            { "value": "50.0", "level": 5 },
-            { "value": "50.0", "level": 6 },
-            { "value": "50.0", "level": 7 },
-            { "value": "50.0", "level": 8 },
-            { "value": "50.0", "level": 9 },
-            { "value": "50.0", "level": 10 },
-            { "value": "50.0", "level": 11 },
-            { "value": "50.0", "level": 12 },
-            { "value": "50.0", "level": 13 },
-            { "value": "50.0", "level": 14 }
+            {
+              "level": 1,
+              "value": "50"
+            },
+            {
+              "level": 2,
+              "value": "50"
+            },
+            {
+              "level": 3,
+              "value": "50"
+            },
+            {
+              "level": 4,
+              "value": "50"
+            },
+            {
+              "level": 5,
+              "value": "50"
+            },
+            {
+              "level": 6,
+              "value": "50"
+            },
+            {
+              "level": 7,
+              "value": "50"
+            },
+            {
+              "level": 8,
+              "value": "50"
+            },
+            {
+              "level": 9,
+              "value": "50"
+            },
+            {
+              "level": 10,
+              "value": "50"
+            },
+            {
+              "level": 11,
+              "value": "50"
+            },
+            {
+              "level": 12,
+              "value": "50"
+            },
+            {
+              "level": 13,
+              "value": "50"
+            },
+            {
+              "level": 14,
+              "value": "50"
+            },
+            {
+              "level": 15,
+              "value": "50"
+            }
           ]
         },
         {
           "name": "Dano Contínuo de Ataque Carregado: Justiça Igual",
+          "damageType": "HYDRO",
+          "target": "charged_attack",
           "power": [
-            { "value": "7.32% de Vida Máxima", "level": 1 },
-            { "value": "7.91% de Vida Máxima", "level": 2 },
-            { "value": "8.51% de Vida Máxima", "level": 3 },
-            { "value": "9.36% de Vida Máxima", "level": 4 },
-            { "value": "9.96% de Vida Máxima", "level": 5 },
-            { "value": "10.64% de Vida Máxima", "level": 6 },
-            { "value": "11.57% de Vida Máxima", "level": 7 },
-            { "value": "12.51% de Vida Máxima", "level": 8 },
-            { "value": "13.45% de Vida Máxima", "level": 9 },
-            { "value": "14.47% de Vida Máxima", "level": 10 },
-            { "value": "15.49% de Vida Máxima", "level": 11 },
-            { "value": "16.51% de Vida Máxima", "level": 12 },
-            { "value": "17.53% de Vida Máxima", "level": 13 },
-            { "value": "18.55% de Vida Máxima", "level": 14 }
+            {
+              "level": 1,
+              "value": "7.3186% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.073186,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "7.9143% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.079143,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "8.51% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.0851,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "9.361% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.09361,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "9.9567% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.099567,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "10.6375% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.106375,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "11.5736% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.115736,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "12.5097% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.125097,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "13.4458% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.134458,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "14.467% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.14467,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "15.4882% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.154882,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "16.5094% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.165094,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "17.5306% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.175306,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "18.5518% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.185518,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "19.573% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.19573,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Regeneração de Vida",
+          "type": "healing",
           "power": [
-            { "value": "16.0 de Vida Máxima/Gota", "level": 1 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 2 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 3 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 4 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 5 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 6 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 7 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 8 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 9 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 10 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 11 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 12 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 13 },
-            { "value": "16.0 de Vida Máxima/Gota", "level": 14 }
+            {
+              "level": 1,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "16% da Vida Máxima/Gota d'Água Primordial",
+              "components": [
+                {
+                  "scalings": 0.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Vida perdida",
           "power": [
-            { "value": "8% de Vida Máxima/0.5s", "level": 1 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 2 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 3 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 4 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 5 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 6 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 7 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 8 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 9 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 10 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 11 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 12 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 13 },
-            { "value": "8% de Vida Máxima/0.5s", "level": 14 }
-          ]
-        },
-        {
-          "name": "Limite de consumo de Vida",
-          "power": [
-            { "value": "50% da Vida Máxima", "level": 1 },
-            { "value": "50% da Vida Máxima", "level": 2 },
-            { "value": "50% da Vida Máxima", "level": 3 },
-            { "value": "50% da Vida Máxima", "level": 4 },
-            { "value": "50% da Vida Máxima", "level": 5 },
-            { "value": "50% da Vida Máxima", "level": 6 },
-            { "value": "50% da Vida Máxima", "level": 7 },
-            { "value": "50% da Vida Máxima", "level": 8 },
-            { "value": "50% da Vida Máxima", "level": 9 },
-            { "value": "50% da Vida Máxima", "level": 10 },
-            { "value": "50% da Vida Máxima", "level": 11 },
-            { "value": "50% da Vida Máxima", "level": 12 },
-            { "value": "50% da Vida Máxima", "level": 13 },
-            { "value": "50% da Vida Máxima", "level": 14 }
+            {
+              "level": 1,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 2,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 3,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 4,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 5,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 6,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 7,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 8,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 9,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 10,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 11,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 12,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 13,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 14,
+              "value": "8% da Vida Máxima/0.5s"
+            },
+            {
+              "level": 15,
+              "value": "8% da Vida Máxima/0.5s"
+            }
           ]
         },
         {
           "name": "Dano Durante a Queda",
+          "damageType": "HYDRO",
+          "target": "plunging_attack",
           "power": [
-            { "value": "56.8%", "level": 1 },
-            { "value": "61.5%", "level": 2 },
-            { "value": "66.1%", "level": 3 },
-            { "value": "72.7%", "level": 4 },
-            { "value": "77.3%", "level": 5 },
-            { "value": "82.6%", "level": 6 },
-            { "value": "89.9%", "level": 7 },
-            { "value": "97.1%", "level": 8 },
-            { "value": "104.4%", "level": 9 },
-            { "value": "112.3%", "level": 10 },
-            { "value": "120.3%", "level": 11 },
-            { "value": "128.2%", "level": 12 },
-            { "value": "136.1%", "level": 13 },
-            { "value": "144.1%", "level": 14 }
+            {
+              "level": 1,
+              "value": "56.8288%",
+              "components": [
+                {
+                  "scalings": 0.568288,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "61.4544%",
+              "components": [
+                {
+                  "scalings": 0.614544,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "66.08%",
+              "components": [
+                {
+                  "scalings": 0.6608,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "72.688%",
+              "components": [
+                {
+                  "scalings": 0.72688,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "77.3136%",
+              "components": [
+                {
+                  "scalings": 0.773136,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "82.6%",
+              "components": [
+                {
+                  "scalings": 0.826,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "89.8688%",
+              "components": [
+                {
+                  "scalings": 0.898688,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "97.1376%",
+              "components": [
+                {
+                  "scalings": 0.971376,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "104.4064%",
+              "components": [
+                {
+                  "scalings": 1.044064,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "112.336%",
+              "components": [
+                {
+                  "scalings": 1.12336,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "120.2656%",
+              "components": [
+                {
+                  "scalings": 1.202656,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "128.1952%",
+              "components": [
+                {
+                  "scalings": 1.281952,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "136.1248%",
+              "components": [
+                {
+                  "scalings": 1.361248,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "144.0544%",
+              "components": [
+                {
+                  "scalings": 1.440544,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "151.984%",
+              "components": [
+                {
+                  "scalings": 1.51984,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Dano de Queda de Baixa/Alta Altitude",
+          "name": "Dano de Queda de Baixa Altitude",
+          "damageType": "HYDRO",
+          "target": "plunging_attack",
           "power": [
-            { "value": "114%/142%", "level": 1 },
-            { "value": "123%/153%", "level": 2 },
-            { "value": "132%/165%", "level": 3 },
-            { "value": "145%/182%", "level": 4 },
-            { "value": "155%/193%", "level": 5 },
-            { "value": "165%/206%", "level": 6 },
-            { "value": "180%/224%", "level": 7 },
-            { "value": "194%/243%", "level": 8 },
-            { "value": "209%/261%", "level": 9 },
-            { "value": "225%/281%", "level": 10 },
-            { "value": "240%/300%", "level": 11 },
-            { "value": "256%/320%", "level": 12 },
-            { "value": "272%/340%", "level": 13 },
-            { "value": "288%/360%", "level": 14 }
+            {
+              "level": 1,
+              "value": "113.6335%",
+              "components": [
+                {
+                  "scalings": 1.136335,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "122.8828%",
+              "components": [
+                {
+                  "scalings": 1.228828,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "132.132%",
+              "components": [
+                {
+                  "scalings": 1.32132,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "145.3452%",
+              "components": [
+                {
+                  "scalings": 1.453452,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "154.5944%",
+              "components": [
+                {
+                  "scalings": 1.545944,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "165.165%",
+              "components": [
+                {
+                  "scalings": 1.65165,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "179.6995%",
+              "components": [
+                {
+                  "scalings": 1.796995,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "194.234%",
+              "components": [
+                {
+                  "scalings": 1.94234,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "208.7686%",
+              "components": [
+                {
+                  "scalings": 2.087686,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "224.6244%",
+              "components": [
+                {
+                  "scalings": 2.246244,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "240.4802%",
+              "components": [
+                {
+                  "scalings": 2.404802,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "256.3361%",
+              "components": [
+                {
+                  "scalings": 2.563361,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "272.1919%",
+              "components": [
+                {
+                  "scalings": 2.721919,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "288.0478%",
+              "components": [
+                {
+                  "scalings": 2.880478,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "303.9036%",
+              "components": [
+                {
+                  "scalings": 3.039036,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dano de Queda de Alta Altitude",
+          "damageType": "HYDRO",
+          "target": "plunging_attack",
+          "power": [
+            {
+              "level": 1,
+              "value": "141.9344%",
+              "components": [
+                {
+                  "scalings": 1.419344,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "153.4872%",
+              "components": [
+                {
+                  "scalings": 1.534872,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "165.04%",
+              "components": [
+                {
+                  "scalings": 1.6504,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "181.544%",
+              "components": [
+                {
+                  "scalings": 1.81544,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "193.0968%",
+              "components": [
+                {
+                  "scalings": 1.930968,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "206.3%",
+              "components": [
+                {
+                  "scalings": 2.063,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "224.4544%",
+              "components": [
+                {
+                  "scalings": 2.244544,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "242.6088%",
+              "components": [
+                {
+                  "scalings": 2.426088,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "260.7632%",
+              "components": [
+                {
+                  "scalings": 2.607632,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "280.568%",
+              "components": [
+                {
+                  "scalings": 2.80568,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "300.3728%",
+              "components": [
+                {
+                  "scalings": 3.003728,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "320.1776%",
+              "components": [
+                {
+                  "scalings": 3.201776,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "339.9824%",
+              "components": [
+                {
+                  "scalings": 3.399824,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "359.7872%",
+              "components": [
+                {
+                  "scalings": 3.597872,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "379.592%",
+              "components": [
+                {
+                  "scalings": 3.79592,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         }
       ],
@@ -233,149 +1971,1147 @@
     {
       "name": "Lágrimas, Eu Retribuirei",
       "unlock": "Habilidade Elemental",
-      "description": "Invoca uma Cachoeira Furiosa que causa Dano Hydro em AdE com base na Vida Máxima de Neuvillette contra os inimigos em sua frente. Ao atingir um inimigo, gera 3 Gotas d'Água Primordial.\n\nArkhe: Pneuma\nPeriodicamente, quando a Cachoeira Furiosa cair, um Espinho Espiritual cairá, perfurando inimigos e causando Dano Hydro com Pneuma.\n\n\"A lei restringe todos os crimes, mas não extingue o mal.\"\n\n",
+      "description": "Invoca uma Cachoeira Furiosa que causa Dano Hydro em AdE com base na Vida Máxima de Neuvillette contra os inimigos em sua frente. Ao atingir um inimigo, gera 3 Gotas d'Água Primordial.\n\nArkhe: Pneuma\nPeriodicamente, quando a Cachoeira Furiosa cair, um Espinho Espiritual cairá, perfurando inimigos e causando Dano Hydro com Pneuma.\n\n\"A lei restringe todos os crimes, mas não extingue o mal.\"",
       "upgrades": [
         {
           "name": "Dano de Habilidade",
+          "damageType": "HYDRO",
+          "target": "elemental_skill",
           "power": [
-            { "value": "12.86% de Vida Máxima", "level": 1 },
-            { "value": "13.83% de Vida Máxima", "level": 2 },
-            { "value": "14.79% de Vida Máxima", "level": 3 },
-            { "value": "16.08% de Vida Máxima", "level": 4 },
-            { "value": "17.04% de Vida Máxima", "level": 5 },
-            { "value": "18.01% de Vida Máxima", "level": 6 },
-            { "value": "19.30% de Vida Máxima", "level": 7 },
-            { "value": "20.58% de Vida Máxima", "level": 8 },
-            { "value": "21.87% de Vida Máxima", "level": 9 },
-            { "value": "23.16% de Vida Máxima", "level": 10 }
+            {
+              "level": 1,
+              "value": "12.864% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.12864,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "13.8288% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.138288,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "14.7936% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.147936,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "16.08% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.1608,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "17.0448% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.170448,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "18.0096% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.180096,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "19.296% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.19296,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "20.5824% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.205824,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "21.8688% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.218688,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "23.1552% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.231552,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "24.4416% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.244416,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "25.728% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.25728,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "27.336% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.27336,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "28.944% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.28944,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "30.552% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.30552,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Dano de Espinho Espiritual",
+          "name": "Dano do Espinho Espiritual",
+          "damageType": "HYDRO",
+          "target": "elemental_skill",
           "power": [
-            { "value": "20.8%", "level": 1 },
-            { "value": "22.4%", "level": 2 },
-            { "value": "23.9%", "level": 3 },
-            { "value": "26.0%", "level": 4 },
-            { "value": "27.6%", "level": 5 },
-            { "value": "29.1%", "level": 6 },
-            { "value": "31.2%", "level": 7 },
-            { "value": "33.33%", "level": 8 },
-            { "value": "35.4%", "level": 9 },
-            { "value": "37.4%", "level": 10 }
+            {
+              "level": 1,
+              "value": "20.8%",
+              "components": [
+                {
+                  "scalings": 0.208,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "22.36%",
+              "components": [
+                {
+                  "scalings": 0.2236,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "23.92%",
+              "components": [
+                {
+                  "scalings": 0.2392,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "26%",
+              "components": [
+                {
+                  "scalings": 0.26,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "27.56%",
+              "components": [
+                {
+                  "scalings": 0.2756,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "29.12%",
+              "components": [
+                {
+                  "scalings": 0.2912,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "31.2%",
+              "components": [
+                {
+                  "scalings": 0.312,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "33.28%",
+              "components": [
+                {
+                  "scalings": 0.3328,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "35.36%",
+              "components": [
+                {
+                  "scalings": 0.3536,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "37.44%",
+              "components": [
+                {
+                  "scalings": 0.3744,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "39.52%",
+              "components": [
+                {
+                  "scalings": 0.3952,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "41.6%",
+              "components": [
+                {
+                  "scalings": 0.416,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "44.2%",
+              "components": [
+                {
+                  "scalings": 0.442,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "46.8%",
+              "components": [
+                {
+                  "scalings": 0.468,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "49.4%",
+              "components": [
+                {
+                  "scalings": 0.494,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Intervalo de Espinho Espiritual",
           "power": [
-            { "value": "10.0s", "level": 1 },
-            { "value": "10.0s", "level": 2 },
-            { "value": "10.0s", "level": 3 },
-            { "value": "10.0s", "level": 4 },
-            { "value": "10.0s", "level": 5 },
-            { "value": "10.0s", "level": 6 },
-            { "value": "10.0s", "level": 7 },
-            { "value": "10.0s", "level": 8 },
-            { "value": "10.0s", "level": 9 },
-            { "value": "10.0s", "level": 10 }
+            {
+              "level": 1,
+              "value": "10s"
+            },
+            {
+              "level": 2,
+              "value": "10s"
+            },
+            {
+              "level": 3,
+              "value": "10s"
+            },
+            {
+              "level": 4,
+              "value": "10s"
+            },
+            {
+              "level": 5,
+              "value": "10s"
+            },
+            {
+              "level": 6,
+              "value": "10s"
+            },
+            {
+              "level": 7,
+              "value": "10s"
+            },
+            {
+              "level": 8,
+              "value": "10s"
+            },
+            {
+              "level": 9,
+              "value": "10s"
+            },
+            {
+              "level": 10,
+              "value": "10s"
+            },
+            {
+              "level": 11,
+              "value": "10s"
+            },
+            {
+              "level": 12,
+              "value": "10s"
+            },
+            {
+              "level": 13,
+              "value": "10s"
+            },
+            {
+              "level": 14,
+              "value": "10s"
+            },
+            {
+              "level": 15,
+              "value": "10s"
+            }
           ]
         },
         {
           "name": "Duração da Gota d'Água Primordial",
           "power": [
-            { "value": "15.0s", "level": 1 },
-            { "value": "15.0s", "level": 2 },
-            { "value": "15.0s", "level": 3 },
-            { "value": "15.0s", "level": 4 },
-            { "value": "15.0s", "level": 5 },
-            { "value": "15.0s", "level": 6 },
-            { "value": "15.0s", "level": 7 },
-            { "value": "15.0s", "level": 8 },
-            { "value": "15.0s", "level": 9 },
-            { "value": "15.0s", "level": 10 }
+            {
+              "level": 1,
+              "value": "15s"
+            },
+            {
+              "level": 2,
+              "value": "15s"
+            },
+            {
+              "level": 3,
+              "value": "15s"
+            },
+            {
+              "level": 4,
+              "value": "15s"
+            },
+            {
+              "level": 5,
+              "value": "15s"
+            },
+            {
+              "level": 6,
+              "value": "15s"
+            },
+            {
+              "level": 7,
+              "value": "15s"
+            },
+            {
+              "level": 8,
+              "value": "15s"
+            },
+            {
+              "level": 9,
+              "value": "15s"
+            },
+            {
+              "level": 10,
+              "value": "15s"
+            },
+            {
+              "level": 11,
+              "value": "15s"
+            },
+            {
+              "level": 12,
+              "value": "15s"
+            },
+            {
+              "level": 13,
+              "value": "15s"
+            },
+            {
+              "level": 14,
+              "value": "15s"
+            },
+            {
+              "level": 15,
+              "value": "15s"
+            }
           ]
         },
         {
           "name": "Tempo de Recarga",
           "power": [
-            { "value": "12.0s", "level": 1 },
-            { "value": "12.0s", "level": 2 },
-            { "value": "12.0s", "level": 3 },
-            { "value": "12.0s", "level": 4 },
-            { "value": "12.0s", "level": 5 },
-            { "value": "12.0s", "level": 6 },
-            { "value": "12.0s", "level": 7 },
-            { "value": "12.0s", "level": 8 },
-            { "value": "12.0s", "level": 9 },
-            { "value": "12.0s", "level": 10 }
+            {
+              "level": 1,
+              "value": "12s"
+            },
+            {
+              "level": 2,
+              "value": "12s"
+            },
+            {
+              "level": 3,
+              "value": "12s"
+            },
+            {
+              "level": 4,
+              "value": "12s"
+            },
+            {
+              "level": 5,
+              "value": "12s"
+            },
+            {
+              "level": 6,
+              "value": "12s"
+            },
+            {
+              "level": 7,
+              "value": "12s"
+            },
+            {
+              "level": 8,
+              "value": "12s"
+            },
+            {
+              "level": 9,
+              "value": "12s"
+            },
+            {
+              "level": 10,
+              "value": "12s"
+            },
+            {
+              "level": 11,
+              "value": "12s"
+            },
+            {
+              "level": 12,
+              "value": "12s"
+            },
+            {
+              "level": 13,
+              "value": "12s"
+            },
+            {
+              "level": 14,
+              "value": "12s"
+            },
+            {
+              "level": 15,
+              "value": "12s"
+            }
           ]
         }
       ],
       "type": "ELEMENTAL_SKILL"
     },
     {
-      "name": "Marés, Eu Retornarei",
+      "name": "Marés, Eu Retornei",
       "unlock": "Explosão Elemental",
       "description": "Lança uma onda poderosa que causa Dano Hydro em AdE com base na Vida Máxima de Neuvillette. Depois de um curto intervalo, 2 cachoeiras cairão e causarão Dano Hydro, gerando 6 Gotas d'Água Primordial numa certa AdE em frente.\n\n\"A lei só é estabelecida após ser publicada, e acima disso, as leis da natureza governam todas as espécies e eras desde a antiguidade.\"",
       "upgrades": [
         {
           "name": "Dano de Habilidade",
+          "damageType": "HYDRO",
+          "target": "elemental_burst",
           "power": [
-            { "value": "22.25% de Vida Máxima", "level": 1 },
-            { "value": "23.93% de Vida Máxima", "level": 2 },
-            { "value": "25.60% de Vida Máxima", "level": 3 },
-            { "value": "27.82% de Vida Máxima", "level": 4 },
-            { "value": "29.49% de Vida Máxima", "level": 5 },
-            { "value": "31.16% de Vida Máxima", "level": 6 },
-            { "value": "33.39% de Vida Máxima", "level": 7 },
-            { "value": "35.61% de Vida Máxima", "level": 8 },
-            { "value": "37.84% de Vida Máxima", "level": 9 },
-            { "value": "40.06% de Vida Máxima", "level": 10 }
+            {
+              "level": 1,
+              "value": "22.2578% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.222578,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "23.9272% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.239272,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "25.5965% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.255965,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "27.8223% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.278223,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "29.4916% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.294916,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "31.161% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.31161,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "33.3868% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.333868,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "35.6125% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.356125,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "37.8383% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.378383,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "40.0641% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.400641,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "42.2899% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.422899,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "44.5157% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.445157,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "47.2979% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.472979,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "50.0801% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.500801,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "52.8624% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.528624,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Dano de Cachoeira",
+          "name": "Dano da Cachoeira",
+          "damageType": "HYDRO",
+          "target": "elemental_burst",
           "power": [
-            { "value": "9.11% de Vida Máxima", "level": 1 },
-            { "value": "9.79% de Vida Máxima", "level": 2 },
-            { "value": "10.47% de Vida Máxima", "level": 3 },
-            { "value": "11.38% de Vida Máxima", "level": 4 },
-            { "value": "12.06% de Vida Máxima", "level": 5 },
-            { "value": "12.75% de Vida Máxima", "level": 6 },
-            { "value": "13.66% de Vida Máxima", "level": 7 },
-            { "value": "14.57% de Vida Máxima", "level": 8 },
-            { "value": "15.48% de Vida Máxima", "level": 9 },
-            { "value": "16.39% de Vida Máxima", "level": 10 }
+            {
+              "level": 1,
+              "value": "9.1055% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.091055,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "value": "9.7884% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.097884,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "value": "10.4713% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.104713,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "value": "11.3818% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.113818,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 5,
+              "value": "12.0647% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.120647,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 6,
+              "value": "12.7477% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.127477,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 7,
+              "value": "13.6582% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.136582,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 8,
+              "value": "14.5688% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.145688,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 9,
+              "value": "15.4793% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.154793,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 10,
+              "value": "16.3898% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.163898,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 11,
+              "value": "17.3004% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.173004,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 12,
+              "value": "18.2109% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.182109,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 13,
+              "value": "19.3491% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.193491,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 14,
+              "value": "20.4873% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.204873,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            },
+            {
+              "level": 15,
+              "value": "21.6255% da Vida Máxima",
+              "components": [
+                {
+                  "scalings": 0.216255,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "hp"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Tempo de Recarga",
           "power": [
-            { "value": "18.0s", "level": 1 },
-            { "value": "18.0s", "level": 2 },
-            { "value": "18.0s", "level": 3 },
-            { "value": "18.0s", "level": 4 },
-            { "value": "18.0s", "level": 5 },
-            { "value": "18.0s", "level": 6 },
-            { "value": "18.0s", "level": 7 },
-            { "value": "18.0s", "level": 8 },
-            { "value": "18.0s", "level": 9 },
-            { "value": "18.0s", "level": 10 }
+            {
+              "level": 1,
+              "value": "18s"
+            },
+            {
+              "level": 2,
+              "value": "18s"
+            },
+            {
+              "level": 3,
+              "value": "18s"
+            },
+            {
+              "level": 4,
+              "value": "18s"
+            },
+            {
+              "level": 5,
+              "value": "18s"
+            },
+            {
+              "level": 6,
+              "value": "18s"
+            },
+            {
+              "level": 7,
+              "value": "18s"
+            },
+            {
+              "level": 8,
+              "value": "18s"
+            },
+            {
+              "level": 9,
+              "value": "18s"
+            },
+            {
+              "level": 10,
+              "value": "18s"
+            },
+            {
+              "level": 11,
+              "value": "18s"
+            },
+            {
+              "level": 12,
+              "value": "18s"
+            },
+            {
+              "level": 13,
+              "value": "18s"
+            },
+            {
+              "level": 14,
+              "value": "18s"
+            },
+            {
+              "level": 15,
+              "value": "18s"
+            }
           ]
         },
         {
           "name": "Energia Elemental",
           "power": [
-            { "value": "70", "level": 1 },
-            { "value": "70", "level": 2 },
-            { "value": "70", "level": 3 },
-            { "value": "70", "level": 4 },
-            { "value": "70", "level": 5 },
-            { "value": "70", "level": 6 },
-            { "value": "70", "level": 7 },
-            { "value": "70", "level": 8 },
-            { "value": "70", "level": 9 },
-            { "value": "70", "level": 10 }
+            {
+              "level": 1,
+              "value": "70"
+            },
+            {
+              "level": 2,
+              "value": "70"
+            },
+            {
+              "level": 3,
+              "value": "70"
+            },
+            {
+              "level": 4,
+              "value": "70"
+            },
+            {
+              "level": 5,
+              "value": "70"
+            },
+            {
+              "level": 6,
+              "value": "70"
+            },
+            {
+              "level": 7,
+              "value": "70"
+            },
+            {
+              "level": 8,
+              "value": "70"
+            },
+            {
+              "level": 9,
+              "value": "70"
+            },
+            {
+              "level": 10,
+              "value": "70"
+            },
+            {
+              "level": 11,
+              "value": "70"
+            },
+            {
+              "level": 12,
+              "value": "70"
+            },
+            {
+              "level": 13,
+              "value": "70"
+            },
+            {
+              "level": 14,
+              "value": "70"
+            },
+            {
+              "level": 15,
+              "value": "70"
+            }
           ]
         }
       ],
@@ -385,103 +3121,256 @@
   "passiveTalents": [
     {
       "name": "Herdeiro do Antigo Legado do Mar",
-      "unlock": "Desbloqueado na Ascenção 1",
-      "description": "Quando um personagem da equipe desencadeia as Reações de Vaporização, Congelamento, Eletricamente Carregado, Florescimento, Redemoinho Hydro ou Reação de Cristalização Hydro, gerará 1 acúmulo do efeito \"Glória do Dragão\" para Neuvillette por 30s. É possível gerar até 3 acúmulos dessa forma. Assim, o Dano do Ataque Carregado: Justiça Igual aumenta em 110%/125%/160%. Os acúmulos de \"Glória do Dragão\" gerados por cada tipo de reação são contados de forma independente.",
-      "level": 1
+      "unlock": "Desbloqueado na Ascensão 1",
+      "description": "Quando um personagem da equipe desencadeia as Reações de Vaporização, Congelamento, Eletricamente Carregado, Carga Lunar, Florescimento, Florescimento Lunar, Redemoinho Hydro, Reação de Cristalização Hydro ou Cristalização Lunar em inimigos, gerará 1 acúmulo do efeito \"Glória do Dragão\" para Neuvillette por 30s. É possível gerar até 3 acúmulos dessa forma. Assim, o Dano do Ataque Carregado: Justiça Igual aumenta em 110%/125%/160%.\nOs acúmulos de \"Glória do Dragão\" gerados por cada tipo de Reação Elemental são contados de forma independente.",
+      "level": 1,
+      "modifiers": [
+        {
+          "label": "Herdeiro do Antigo Legado do Mar — 1/2/3 acúmulos de Glória do Dragão fazem Ataque Carregado: Justiça Igual causar 110%/125%/160% do seu Dano original",
+          "type": "dmg_percent",
+          "target": "charged_attack",
+          "values": [1.1, 1.25, 1.6]
+        }
+      ]
     },
     {
       "name": "Disciplina do Grande Juiz",
-      "unlock": "Desbloqueado na Ascenção 4",
-      "description": "Para cada 1% da Vida Máxima de Neuvillette acima de 30% da Vida Máxima, obtém 0.6% de Bônus de Dano Hydro. É possível aumentar o Dano Hydro em até 30% dessa forma.",
-      "level": 4
+      "unlock": "Desbloqueado na Ascensão 4",
+      "description": "Para cada 1% da Vida de Neuvillette acima de 30% da Vida Máxima, obtém 0.6% de Bônus de Dano Hydro. É possível aumentar o Dano Hydro em até 30% dessa forma.",
+      "level": 4,
+      "modifiers": [
+        {
+          "label": "Disciplina do Grande Juiz — Bônus de Dano Hydro por cada 1% da Vida atual de Neuvillette acima de 30% da Vida Máxima (máx. 50 passos = 30% com 80% de Vida)",
+          "type": "elemental_dmg_percent",
+          "element": "HYDRO",
+          "values": [0.006],
+          "accumulations": 50,
+          "maxValues": [0.3],
+          "bonus": true
+        }
+      ]
     },
     {
       "name": "Reunindo-se como a Maré",
       "unlock": "Desbloqueado automaticamente",
-      "description": "Aumenta a Veloc. Mov. ao correr embaixo da água para os membros da equipe em 15%.\nNão é acumulável com Talentos Passivos que fornecem o mesmo efeito."
+      "description": "Aumenta a Veloc. Mov. ao correr embaixo da água para os membros da equipe em 15%.\nNão é acumulável com Talentos Passivos que fornecem o mesmo efeito.",
+      "modifiers": []
     }
   ],
   "constellations": [
     {
       "name": "Instituição Venerável",
       "unlock": "Constelação Lv. 1",
-      "description": "Quando Neuvillette entra no campo de batalha, ele obtém um acúmulo de \"Glória do Dragão\" do Talento Passivo \"Herdeiro do Antigo Legado do Mar\". É necessário ter desbloqueado o Talento Passivo \"Herdeiro do Antigo Legado do Mar\".\nAlém disso, ao lançar seu Fortalecimento de Ataque Carregado: Reprimenda Judicial e Ataque Carregado: Justiça Igual, sua Resistência contra Interrupção aumenta.",
-      "level": 1
+      "description": "Quando Neuvillette entra no campo de batalha, ele obtém um acúmulo de \"Glória do Dragão\" do Talento de Ascensão \"Herdeiro do Antigo Legado do Mar\". É necessário ter desbloqueado o Talento de Ascensão \"Herdeiro do Antigo Legado do Mar\".\nAlém disso, ao lançar seu Fortalecimento de Ataque Carregado: Reprimenda Judicial e Ataque Carregado: Justiça Igual, sua Resistência contra Interrupção aumenta.",
+      "level": 1,
+      "modifiers": []
     },
     {
       "name": "A Lei Ordena",
       "unlock": "Constelação Lv. 2",
-      "description": "O Talento Passivo \"Herdeiro do Antigo Legado do Mar\" é fortalecido: para cada acúmulo de \"Glória do Dragão\", aumenta o Dano CRIT de Ataque Carregado: Justiça Igual em 14%, com um máximo de aumento de 42%.\nÉ necessário ter desbloqueado o Talento Passivo \"Herdeiro do Antigo Legado do Mar\".",
-      "level": 2
+      "description": "O Talento de Ascensão \"Herdeiro do Antigo Legado do Mar\" é fortalecido: para cada acúmulo de \"Glória do Dragão\", aumenta o Dano CRIT de Ataque Carregado: Justiça Igual em 14%, com um máximo de aumento de 42%.\nÉ necessário ter desbloqueado o Talento de Ascensão \"Herdeiro do Antigo Legado do Mar\".",
+      "level": 2,
+      "modifiers": [
+        {
+          "label": "A Lei Ordena — Dano CRIT de Ataque Carregado: Justiça Igual por acúmulo de Glória do Dragão (máx. 3 acúmulos = 42%)",
+          "type": "crit_dmg",
+          "target": "charged_attack",
+          "values": [0.14],
+          "accumulations": 3,
+          "bonus": true
+        }
+      ]
     },
     {
       "name": "Ficção Antiga",
       "unlock": "Constelação Lv. 3",
       "description": "Aumenta o nível do Ataque Normal: Como Águas Paradas em 3.\nO nível máximo de elevação é 15.",
-      "level": 3
+      "level": 3,
+      "modifiers": [],
+      "changes": [
+        {
+          "skillTalents": "Ataque Normal: Como Águas Paradas",
+          "level": true,
+          "add": 3
+        }
+      ]
     },
     {
       "name": "Coroado em Compaixão",
       "unlock": "Constelação Lv. 4",
       "description": "Quando Neuvillette está ativo no campo de batalha e é curado, gerará 1 Gota d'Água Primordial. Esse efeito pode ser desencadeado uma vez a cada 4s.",
-      "level": 4
+      "level": 4,
+      "modifiers": []
     },
     {
       "name": "Julgamento Axiomático",
       "unlock": "Constelação Lv. 5",
       "description": "Aumenta o nível de Marés, Eu Retornei em 3.\nO nível máximo de elevação é 15.",
-      "level": 5
+      "level": 5,
+      "modifiers": [],
+      "changes": [
+        {
+          "skillTalents": "Marés, Eu Retornei",
+          "level": true,
+          "add": 3
+        }
+      ]
     },
     {
       "name": "Recompensa Furiosa",
       "unlock": "Constelação Lv. 6",
       "description": "Ao lançar Ataque Carregado: Justiça Igual, Neuvillette pode absorver as Gotas d'Água Primordial em uma certa AdE próxima. Cada Gota d'Água Primordial absorvida prolongará a duração de Ataque Carregado: Justiça Igual em 1s.\nAlém disso, quando Ataque Carregado: Justiça Igual atingir um inimigo, lançará 2 correntes adicionais a cada 2s. Cada corrente causa Dano Hydro equivalente a 10% da Vida Máxima de Neuvillette. O Dano causado dessa forma é considerado Dano de Ataque Carregado: Justiça Igual.",
-      "level": 6
+      "level": 6,
+      "modifiers": [],
+      "skills": [
+        {
+          "label": "Recompensa Furiosa — Dano de corrente adicional por corrente (dispara 2 a cada 2s quando Justiça Igual atinge; considerado Dano de Ataque Carregado: Justiça Igual)",
+          "damageType": "HYDRO",
+          "target": "charged_attack",
+          "scalings": [
+            {
+              "type": "hp_percent",
+              "values": [0.1],
+              "conditional": {
+                "origin": "character",
+                "attribute": "hp"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "vision_key": "HYDRO",
   "weapon_type": "CATALYST",
   "ascension_materials": {
     "level_20": [
-      { "name": "Varunada Lazurite Sliver", "value": 1 },
-      { "name": "Lumitoile", "value": 3 },
-      { "name": "Transoceanic Pearl", "value": 3 },
-      { "name": "Mora", "value": 20000 }
+      {
+        "name": "Varunada Lazurite Sliver",
+        "value": 1
+      },
+      {
+        "name": "Lumitoile",
+        "value": 3
+      },
+      {
+        "name": "Transoceanic Pearl",
+        "value": 3
+      },
+      {
+        "name": "Mora",
+        "value": 20000
+      }
     ],
     "level_40": [
-      { "name": "Varunada Lazurite Fragment", "value": 3 },
-      { "name": "Fontemer Unihorn", "value": 2 },
-      { "name": "Lumitoile", "value": 10 },
-      { "name": "Transoceanic Pearl", "value": 15 },
-      { "name": "Mora", "value": 40000 }
+      {
+        "name": "Varunada Lazurite Fragment",
+        "value": 3
+      },
+      {
+        "name": "Fontemer Unihorn",
+        "value": 2
+      },
+      {
+        "name": "Lumitoile",
+        "value": 10
+      },
+      {
+        "name": "Transoceanic Pearl",
+        "value": 15
+      },
+      {
+        "name": "Mora",
+        "value": 40000
+      }
     ],
     "level_50": [
-      { "name": "Varunada Lazurite Fragment", "value": 6 },
-      { "name": "Fontemer Unihorn", "value": 4 },
-      { "name": "Lumitoile", "value": 20 },
-      { "name": "Transoceanic Chunk", "value": 12 },
-      { "name": "Mora", "value": 60000 }
+      {
+        "name": "Varunada Lazurite Fragment",
+        "value": 6
+      },
+      {
+        "name": "Fontemer Unihorn",
+        "value": 4
+      },
+      {
+        "name": "Lumitoile",
+        "value": 20
+      },
+      {
+        "name": "Transoceanic Chunk",
+        "value": 12
+      },
+      {
+        "name": "Mora",
+        "value": 60000
+      }
     ],
     "level_60": [
-      { "name": "Varunada Lazurite Chunk", "value": 3 },
-      { "name": "Fontemer Unihorn", "value": 8 },
-      { "name": "Lumitoile", "value": 30 },
-      { "name": "Transoceanic Chunk", "value": 18 },
-      { "name": "Mora", "value": 80000 }
+      {
+        "name": "Varunada Lazurite Chunk",
+        "value": 3
+      },
+      {
+        "name": "Fontemer Unihorn",
+        "value": 8
+      },
+      {
+        "name": "Lumitoile",
+        "value": 30
+      },
+      {
+        "name": "Transoceanic Chunk",
+        "value": 18
+      },
+      {
+        "name": "Mora",
+        "value": 80000
+      }
     ],
     "level_70": [
-      { "name": "Varunada Lazurite Chunk", "value": 6 },
-      { "name": "Fontemer Unihorn", "value": 12 },
-      { "name": "Lumitoile", "value": 45 },
-      { "name": "Xenochromatic Crystal", "value": 12 },
-      { "name": "Mora", "value": 100000 }
+      {
+        "name": "Varunada Lazurite Chunk",
+        "value": 6
+      },
+      {
+        "name": "Fontemer Unihorn",
+        "value": 12
+      },
+      {
+        "name": "Lumitoile",
+        "value": 45
+      },
+      {
+        "name": "Xenochromatic Crystal",
+        "value": 12
+      },
+      {
+        "name": "Mora",
+        "value": 100000
+      }
     ],
     "level_80": [
-      { "name": "Varunada Lazurite Gemstone", "value": 6 },
-      { "name": "Fontemer Unihorn", "value": 20 },
-      { "name": "Lumitoile", "value": 60 },
-      { "name": "Xenochromatic Crystal", "value": 24 },
-      { "name": "Mora", "value": 120000 }
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "value": 6
+      },
+      {
+        "name": "Fontemer Unihorn",
+        "value": 20
+      },
+      {
+        "name": "Lumitoile",
+        "value": 60
+      },
+      {
+        "name": "Xenochromatic Crystal",
+        "value": 24
+      },
+      {
+        "name": "Mora",
+        "value": 120000
+      }
     ]
   }
 }
