@@ -19,115 +19,1482 @@
       "description": "Ataque Normal\nEvoca espíritos kitsune que realizam até 3 ataques que infligem Dano Electro.\n\nAtaque Carregado\nConsome uma certa quantidade de Stamina que inflige Dano Electro em uma AdE após um curto período de canalização.\n\nAtaque Imersivo\nReunindo o poder do relâmpago, Yae Miko mergulha ao chão em pleno ar, infligindo dano a todos os inimigos em seu caminho. Inflige Dano Electro em uma AdE durante o impacto com o chão.",
       "upgrades": [
         {
-          "name": "Dano do 1° Golpe",
+          "name": "Dano do 1º Golpe",
+          "damageType": "ELECTRO",
+          "target": "normal_attack",
           "power": [
-            { "value": "39.7%", "level": 1 },
-            { "value": "42.6%", "level": 2 },
-            { "value": "45.6%", "level": 3 },
-            { "value": "49.6%", "level": 4 },
-            { "value": "52.6%", "level": 5 },
-            { "value": "55.5%", "level": 6 },
-            { "value": "59.5%", "level": 7 },
-            { "value": "63.5%", "level": 8 },
-            { "value": "67.4%", "level": 9 },
-            { "value": "71.4%", "level": 10 },
-            { "value": "75.4%", "level": 11 }
+            {
+              "value": "39.6584%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 0.396584,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "42.6328%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 0.426328,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "45.6072%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 0.456072,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "49.573%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 0.49573,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "52.5474%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 0.525474,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "55.5218%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 0.555218,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "59.4876%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 0.594876,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "63.4534%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 0.634534,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "67.4193%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 0.674193,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "71.3851%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 0.713851,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "75.351%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 0.75351,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "79.3168%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 0.793168,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "84.2741%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 0.842741,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "89.2314%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 0.892314,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "94.1887%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 0.941887,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Dano do 2° Golpe",
+          "name": "Dano do 2º Golpe",
+          "damageType": "ELECTRO",
+          "target": "normal_attack",
           "power": [
-            { "value": "38.5%", "level": 1 },
-            { "value": "41.4%", "level": 2 },
-            { "value": "44.3%", "level": 3 },
-            { "value": "48.2%", "level": 4 },
-            { "value": "51%", "level": 5 },
-            { "value": "53.9%", "level": 6 },
-            { "value": "57.8%", "level": 7 },
-            { "value": "61.6%", "level": 8 },
-            { "value": "65.5%", "level": 9 },
-            { "value": "69.3%", "level": 10 },
-            { "value": "73.2%", "level": 11 }
+            {
+              "value": "38.5192%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 0.385192,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "41.4081%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 0.414081,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "44.2971%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 0.442971,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "48.149%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 0.48149,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "51.0379%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 0.510379,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "53.9269%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 0.539269,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "57.7788%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 0.577788,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "61.6307%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 0.616307,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "65.4826%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 0.654826,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "69.3346%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 0.693346,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "73.1865%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 0.731865,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "77.0384%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 0.770384,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "81.8533%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 0.818533,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "86.6682%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 0.866682,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "91.4831%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 0.914831,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Dano do 3° Golpe",
+          "name": "Dano do 3º Golpe",
+          "damageType": "ELECTRO",
+          "target": "normal_attack",
           "power": [
-            { "value": "56.9%", "level": 1 },
-            { "value": "61.2%", "level": 2 },
-            { "value": "65.4%", "level": 3 },
-            { "value": "71.1%", "level": 4 },
-            { "value": "75.4%", "level": 5 },
-            { "value": "79.6%", "level": 6 },
-            { "value": "85.3%", "level": 7 },
-            { "value": "91%", "level": 8 },
-            { "value": "96.7%", "level": 9 },
-            { "value": "102.4%", "level": 10 },
-            { "value": "108.1%", "level": 11 }
+            {
+              "value": "56.8888%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 0.568888,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "61.1555%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 0.611555,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "65.4221%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 0.654221,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "71.111%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 0.71111,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "75.3777%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 0.753777,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "79.6443%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 0.796443,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "85.3332%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 0.853332,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "91.0221%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 0.910221,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "96.711%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 0.96711,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "102.3998%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 1.023998,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "108.0887%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.080887,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "113.7776%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.137776,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "120.8887%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.208887,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "127.9998%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.279998,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "135.1109%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 1.351109,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Dano de Ataque Carregado",
+          "damageType": "ELECTRO",
+          "target": "charged_attack",
           "power": [
-            { "value": "142.9%", "level": 1 },
-            { "value": "153.6%", "level": 2 },
-            { "value": "164.3%", "level": 3 },
-            { "value": "178.6%", "level": 4 },
-            { "value": "189.3%", "level": 5 },
-            { "value": "200.1%", "level": 6 },
-            { "value": "214.3%", "level": 7 },
-            { "value": "228.6%", "level": 8 },
-            { "value": "242.9%", "level": 9 },
-            { "value": "257.2%", "level": 10 },
-            { "value": "271.5%", "level": 11 }
+            {
+              "value": "142.8948%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 1.428948,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "153.612%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 1.53612,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "164.3291%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 1.643291,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "178.6185%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 1.786185,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "189.3357%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 1.893357,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "200.0528%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 2.000528,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "214.3423%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 2.143423,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "228.6317%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 2.286317,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "242.9212%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 2.429212,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "257.2107%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 2.572107,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "271.5002%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 2.715002,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "285.7897%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 2.857897,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "303.6515%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 3.036515,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "321.5134%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 3.215134,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "339.3752%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 3.393752,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Consumo de Stamina de Ataque Carregado",
           "power": [
-            { "value": "50", "level": 1 },
-            { "value": "50", "level": 2 },
-            { "value": "50", "level": 3 },
-            { "value": "50", "level": 4 },
-            { "value": "50", "level": 5 },
-            { "value": "50", "level": 6 },
-            { "value": "50", "level": 7 },
-            { "value": "50", "level": 8 },
-            { "value": "50", "level": 9 },
-            { "value": "50", "level": 10 },
-            { "value": "50", "level": 11 }
+            {
+              "value": "50",
+              "level": 1
+            },
+            {
+              "value": "50",
+              "level": 2
+            },
+            {
+              "value": "50",
+              "level": 3
+            },
+            {
+              "value": "50",
+              "level": 4
+            },
+            {
+              "value": "50",
+              "level": 5
+            },
+            {
+              "value": "50",
+              "level": 6
+            },
+            {
+              "value": "50",
+              "level": 7
+            },
+            {
+              "value": "50",
+              "level": 8
+            },
+            {
+              "value": "50",
+              "level": 9
+            },
+            {
+              "value": "50",
+              "level": 10
+            },
+            {
+              "value": "50",
+              "level": 11
+            },
+            {
+              "value": "50",
+              "level": 12
+            },
+            {
+              "value": "50",
+              "level": 13
+            },
+            {
+              "value": "50",
+              "level": 14
+            },
+            {
+              "value": "50",
+              "level": 15
+            }
           ]
         },
         {
           "name": "Dano Durante a Queda",
+          "damageType": "ELECTRO",
+          "target": "plunging_attack",
           "power": [
-            { "value": "56.8%", "level": 1 },
-            { "value": "61.5%", "level": 2 },
-            { "value": "66.1%", "level": 3 },
-            { "value": "72.7%", "level": 4 },
-            { "value": "77.3%", "level": 5 },
-            { "value": "82.6%", "level": 6 },
-            { "value": "89.9%", "level": 7 },
-            { "value": "97.1%", "level": 8 },
-            { "value": "104%", "level": 9 },
-            { "value": "112%", "level": 10 },
-            { "value": "120%", "level": 11 }
+            {
+              "value": "56.8288%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 0.568288,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "61.4544%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 0.614544,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "66.08%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 0.6608,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "72.688%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 0.72688,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "77.3136%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 0.773136,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "82.6%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 0.826,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "89.8688%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 0.898688,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "97.1376%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 0.971376,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "104.4064%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 1.044064,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "112.336%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 1.12336,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "120.2656%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.202656,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "128.1952%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.281952,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "136.1248%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.361248,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "144.0544%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.440544,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "151.984%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 1.51984,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Dano de Queda de Baixa/Alta Altitude",
+          "name": "Dano de Queda de Baixa Altitude",
+          "damageType": "ELECTRO",
+          "target": "plunging_attack",
           "power": [
-            { "value": "114%/142%", "level": 1 },
-            { "value": "123%/153%", "level": 2 },
-            { "value": "132%/162%", "level": 3 },
-            { "value": "145%/182%", "level": 4 },
-            { "value": "155%/193%", "level": 5 },
-            { "value": "165%/206%", "level": 6 },
-            { "value": "180%/224%", "level": 7 },
-            { "value": "194%/243%", "level": 8 },
-            { "value": "209%/261%", "level": 9 },
-            { "value": "225%/281%", "level": 10 },
-            { "value": "240%/300%", "level": 11 }
+            {
+              "value": "113.6335%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 1.136335,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "122.8828%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 1.228828,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "132.132%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 1.32132,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "145.3452%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 1.453452,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "154.5944%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 1.545944,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "165.165%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 1.65165,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "179.6995%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 1.796995,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "194.234%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 1.94234,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "208.7686%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 2.087686,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "224.6244%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 2.246244,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "240.4802%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 2.404802,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "256.3361%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 2.563361,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "272.1919%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 2.721919,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "288.0478%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 2.880478,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "303.9036%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 3.039036,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dano de Queda de Alta Altitude",
+          "damageType": "ELECTRO",
+          "target": "plunging_attack",
+          "power": [
+            {
+              "value": "141.9344%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 1.419344,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "153.4872%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 1.534872,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "165.04%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 1.6504,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "181.544%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 1.81544,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "193.0968%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 1.930968,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "206.3%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 2.063,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "224.4544%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 2.244544,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "242.6088%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 2.426088,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "260.7632%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 2.607632,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "280.568%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 2.80568,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "300.3728%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 3.003728,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "320.1776%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 3.201776,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "339.9824%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 3.399824,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "359.7872%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 3.597872,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "379.592%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 3.79592,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         }
       ],
@@ -140,110 +1507,940 @@
       "upgrades": [
         {
           "name": "Dano da Sesshou Sakura — Nível 1",
+          "damageType": "ELECTRO",
+          "target": "elemental_skill",
           "power": [
-            { "value": "60.7%", "level": 1 },
-            { "value": "65.2%", "level": 2 },
-            { "value": "69.8%", "level": 3 },
-            { "value": "75.8%", "level": 4 },
-            { "value": "80.4%", "level": 5 },
-            { "value": "84.9%", "level": 6 },
-            { "value": "91%", "level": 7 },
-            { "value": "97.1%", "level": 8 },
-            { "value": "103.1%", "level": 9 },
-            { "value": "109.2%", "level": 10 },
-            { "value": "115.3%", "level": 11 },
-            { "value": "121.3%", "level": 12 },
-            { "value": "128.9%", "level": 13 }
+            {
+              "value": "60.672%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 0.60672,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "65.2224%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 0.652224,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "69.7728%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 0.697728,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "75.84%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 0.7584,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "80.3904%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 0.803904,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "84.9408%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 0.849408,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "91.008%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 0.91008,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "97.0752%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 0.970752,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "103.1424%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 1.031424,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "109.2096%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 1.092096,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "115.2768%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.152768,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "121.344%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.21344,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "128.928%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.28928,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "136.512%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.36512,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "144.096%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 1.44096,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Dano da Sesshou Sakura — Nível 2",
+          "damageType": "ELECTRO",
+          "target": "elemental_skill",
           "power": [
-            { "value": "75.8%", "level": 1 },
-            { "value": "81.5%", "level": 2 },
-            { "value": "87.2%", "level": 3 },
-            { "value": "94.8%", "level": 4 },
-            { "value": "100.5%", "level": 5 },
-            { "value": "106.2%", "level": 6 },
-            { "value": "113.8%", "level": 7 },
-            { "value": "121.3%", "level": 8 },
-            { "value": "128.9%", "level": 9 },
-            { "value": "136.5%", "level": 10 },
-            { "value": "144.1%", "level": 11 },
-            { "value": "151.7%", "level": 12 },
-            { "value": "161.2%", "level": 13 }
+            {
+              "value": "75.84%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 0.7584,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "81.528%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 0.81528,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "87.216%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 0.87216,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "94.8%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 0.948,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "100.488%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 1.00488,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "106.176%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 1.06176,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "113.76%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 1.1376,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "121.344%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 1.21344,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "128.928%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 1.28928,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "136.512%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 1.36512,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "144.096%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.44096,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "151.68%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.5168,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "161.16%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 1.6116,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "170.64%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 1.7064,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "180.12%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 1.8012,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Dano da Sesshou Sakura — Nível 3",
+          "damageType": "ELECTRO",
+          "target": "elemental_skill",
           "power": [
-            { "value": "94.8%", "level": 1 },
-            { "value": "101.9%", "level": 2 },
-            { "value": "109%", "level": 3 },
-            { "value": "118.5%", "level": 4 },
-            { "value": "125.6%", "level": 5 },
-            { "value": "132.7%", "level": 6 },
-            { "value": "142.2%", "level": 7 },
-            { "value": "151.7%", "level": 8 },
-            { "value": "161.2%", "level": 9 },
-            { "value": "170.6%", "level": 10 },
-            { "value": "180.1%", "level": 11 },
-            { "value": "189.6%", "level": 12 },
-            { "value": "201.5%", "level": 13 }
+            {
+              "value": "94.8%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 0.948,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "101.91%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 1.0191,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "109.02%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 1.0902,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "118.5%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 1.185,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "125.61%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 1.2561,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "132.72%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 1.3272,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "142.2%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 1.422,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "151.68%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 1.5168,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "161.16%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 1.6116,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "170.64%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 1.7064,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "180.12%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 1.8012,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "189.6%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 1.896,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "201.45%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 2.0145,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "213.3%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 2.133,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "225.15%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 2.2515,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Dano da Sesshou Sakura — Nível 4",
+          "damageType": "ELECTRO",
+          "target": "elemental_skill",
           "power": [
-            { "value": "118.5%", "level": 1 },
-            { "value": "127.4%", "level": 2 },
-            { "value": "136.3%", "level": 3 },
-            { "value": "148.1%", "level": 4 },
-            { "value": "157%", "level": 5 },
-            { "value": "165.9%", "level": 6 },
-            { "value": "177.8%", "level": 7 },
-            { "value": "189.6%", "level": 8 },
-            { "value": "201.5%", "level": 9 },
-            { "value": "213.3%", "level": 10 },
-            { "value": "225.2%", "level": 11 },
-            { "value": "237%", "level": 12 },
-            { "value": "251.8%", "level": 13 }
+            {
+              "value": "118.5%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 1.185,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "127.3875%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 1.273875,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "136.275%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 1.36275,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "148.125%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 1.48125,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "157.0125%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 1.570125,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "165.9%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 1.659,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "177.75%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 1.7775,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "189.6%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 1.896,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "201.45%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 2.0145,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "213.3%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 2.133,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "225.15%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 2.2515,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "237%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 2.37,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "251.8125%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 2.518125,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "266.625%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 2.66625,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "281.4375%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 2.814375,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Duração",
           "power": [
-            { "value": "14s", "level": 1 },
-            { "value": "14s", "level": 2 },
-            { "value": "14s", "level": 3 },
-            { "value": "14s", "level": 4 },
-            { "value": "14s", "level": 5 },
-            { "value": "14s", "level": 6 },
-            { "value": "14s", "level": 7 },
-            { "value": "14s", "level": 8 },
-            { "value": "14s", "level": 9 },
-            { "value": "14s", "level": 10 },
-            { "value": "14s", "level": 11 },
-            { "value": "14s", "level": 12 },
-            { "value": "14s", "level": 13 }
+            {
+              "value": "14s",
+              "level": 1
+            },
+            {
+              "value": "14s",
+              "level": 2
+            },
+            {
+              "value": "14s",
+              "level": 3
+            },
+            {
+              "value": "14s",
+              "level": 4
+            },
+            {
+              "value": "14s",
+              "level": 5
+            },
+            {
+              "value": "14s",
+              "level": 6
+            },
+            {
+              "value": "14s",
+              "level": 7
+            },
+            {
+              "value": "14s",
+              "level": 8
+            },
+            {
+              "value": "14s",
+              "level": 9
+            },
+            {
+              "value": "14s",
+              "level": 10
+            },
+            {
+              "value": "14s",
+              "level": 11
+            },
+            {
+              "value": "14s",
+              "level": 12
+            },
+            {
+              "value": "14s",
+              "level": 13
+            },
+            {
+              "value": "14s",
+              "level": 14
+            },
+            {
+              "value": "14s",
+              "level": 15
+            }
           ]
         },
         {
           "name": "Tempo de Recarga",
           "power": [
-            { "value": "4s", "level": 1 },
-            { "value": "4s", "level": 2 },
-            { "value": "4s", "level": 3 },
-            { "value": "4s", "level": 4 },
-            { "value": "4s", "level": 5 },
-            { "value": "4s", "level": 6 },
-            { "value": "4s", "level": 7 },
-            { "value": "4s", "level": 8 },
-            { "value": "4s", "level": 9 },
-            { "value": "4s", "level": 10 },
-            { "value": "4s", "level": 11 },
-            { "value": "4s", "level": 12 },
-            { "value": "4s", "level": 13 }
+            {
+              "value": "4s",
+              "level": 1
+            },
+            {
+              "value": "4s",
+              "level": 2
+            },
+            {
+              "value": "4s",
+              "level": 3
+            },
+            {
+              "value": "4s",
+              "level": 4
+            },
+            {
+              "value": "4s",
+              "level": 5
+            },
+            {
+              "value": "4s",
+              "level": 6
+            },
+            {
+              "value": "4s",
+              "level": 7
+            },
+            {
+              "value": "4s",
+              "level": 8
+            },
+            {
+              "value": "4s",
+              "level": 9
+            },
+            {
+              "value": "4s",
+              "level": 10
+            },
+            {
+              "value": "4s",
+              "level": 11
+            },
+            {
+              "value": "4s",
+              "level": 12
+            },
+            {
+              "value": "4s",
+              "level": 13
+            },
+            {
+              "value": "4s",
+              "level": 14
+            },
+            {
+              "value": "4s",
+              "level": 15
+            }
           ]
         }
       ],
@@ -252,78 +2449,540 @@
     {
       "name": "Grande Arte Secreta: Tenko Kenshin",
       "unlock": "Explosão Elemental",
-      "description": "A lenda da \"kitsunetsuki\", ou a manifestação do poder kitsune, é uma das lendas de Inazuma. Dentre elas, a da Kitsune Celestial é considerada especial, caindo sobre os inimigos do Grande Santuário Narukami sob a forma de relâmpagos, causando Dano Electro em uma AdE.\nQuando ela usa esta habilidade, Yae Miko irá retirar os selos das Sesshou Sakura próximas, destruindo suas formas externas e transformando-as em Relâmpagos de Kitsunes Celestiais que caem dos céus, causando Dano Electro em uma AdE. Cada Sesshou Sakura destruída desta forma irá criar um Relâmpago.\n\nYae apenas usa os sinais da Kitsune Celestial em momentos assim, empunhando o próprio relâmpago. Todos que viram a cauda da Senhora Guuji foram transformados em cinzas, portanto, lembre-se, a Senhorita Yae não tem cauda alguma.",
+      "description": "A lenda da \"kitsunetsuki\", ou a manifestação do poder kitsune, é uma das lendas de Inazuma. Dentre elas, a da Kitsune Celestial é considerada especial, caindo sobre os inimigos do Grande Santuário Narukami sob a forma de relâmpagos, causando Dano Electro em uma AdE.\nQuando ela usa esta habilidade, Yae Miko irá retirar os selos das Sesshou Sakura próximas, destruindo suas formas externas e transformando-as em Relâmpagos de Kitsunes Celestiais que caem dos céus, causando Dano Electro em uma AdE. Cada Sesshou Sakura destruída desta forma irá criar um Relâmpago.\n\nYae apenas usa os sinais da Kitsune Celestial em momentos assim, empunhando o próprio relâmpago. Todos que viram a cauda da Senhora Guuji foram transformados em cinzas, portanto, lembre-se, a Senhorita Yae não tem cauda alguma.\n\nKit aprimorado — estado condicional de Brilho Reluzente\nA lenda da \"kitsunetsuki\", ou a manifestação do poder kitsune, é uma das lendas de Inazuma. Dentre elas, a da Kitsune Celestial é considerada especial, caindo sobre os inimigos do Grande Santuário Narukami sob a forma de relâmpagos, causando Dano Electro em uma AdE.\nQuando ela usa esta habilidade, Yae Miko se baseará nos selos das Sesshou Sakura próximas, destruindo suas formas externas e transformando-as em Relâmpagos de Kitsunes Celestiais que caem dos céus, causando Dano Electro em uma AdE. Cada Sesshou Sakura próxima pode fazer cair um Relâmpago de Kitsune Celestial.\n\nYae apenas usa os sinais da Kitsune Celestial em momentos assim, empunhando o próprio relâmpago. Todos que viram a cauda da Senhorita Guuji foram transformados em cinzas, portanto, lembre-se, a Senhorita Yae não tem cauda alguma.",
       "upgrades": [
         {
           "name": "Dano de Habilidade",
+          "damageType": "ELECTRO",
+          "target": "elemental_burst",
           "power": [
-            { "value": "260%", "level": 1 },
-            { "value": "280%", "level": 2 },
-            { "value": "299%", "level": 3 },
-            { "value": "325%", "level": 4 },
-            { "value": "345%", "level": 5 },
-            { "value": "364%", "level": 6 },
-            { "value": "390%", "level": 7 },
-            { "value": "416%", "level": 8 },
-            { "value": "442%", "level": 9 },
-            { "value": "468%", "level": 10 },
-            { "value": "494%", "level": 11 },
-            { "value": "520%", "level": 12 },
-            { "value": "553%", "level": 13 }
+            {
+              "value": "260%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 2.6,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "279.5%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 2.795,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "299%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 2.99,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "325%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 3.25,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "344.5%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 3.445,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "364%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 3.64,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "390%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 3.9,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "416%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 4.16,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "442%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 4.42,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "468%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 4.68,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "494%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 4.94,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "520%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 5.2,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "552.5%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 5.525,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "585%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 5.85,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "617.5%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 6.175,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
           "name": "Dano do Relâmpago de Kitsune Celestial",
+          "damageType": "ELECTRO",
+          "target": "elemental_burst",
           "power": [
-            { "value": "334%", "level": 1 },
-            { "value": "359%", "level": 2 },
-            { "value": "384%", "level": 3 },
-            { "value": "417%", "level": 4 },
-            { "value": "442%", "level": 5 },
-            { "value": "467%", "level": 6 },
-            { "value": "501%", "level": 7 },
-            { "value": "534%", "level": 8 },
-            { "value": "568%", "level": 9 },
-            { "value": "601%", "level": 10 },
-            { "value": "634%", "level": 11 },
-            { "value": "668%", "level": 12 },
-            { "value": "709%", "level": 13 }
+            {
+              "value": "333.816%",
+              "level": 1,
+              "components": [
+                {
+                  "scalings": 3.33816,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "358.8522%",
+              "level": 2,
+              "components": [
+                {
+                  "scalings": 3.588522,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "383.8884%",
+              "level": 3,
+              "components": [
+                {
+                  "scalings": 3.838884,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "417.27%",
+              "level": 4,
+              "components": [
+                {
+                  "scalings": 4.1727,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "442.3062%",
+              "level": 5,
+              "components": [
+                {
+                  "scalings": 4.423062,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "467.3424%",
+              "level": 6,
+              "components": [
+                {
+                  "scalings": 4.673424,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "500.724%",
+              "level": 7,
+              "components": [
+                {
+                  "scalings": 5.00724,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "534.1056%",
+              "level": 8,
+              "components": [
+                {
+                  "scalings": 5.341056,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "567.4872%",
+              "level": 9,
+              "components": [
+                {
+                  "scalings": 5.674872,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "600.8688%",
+              "level": 10,
+              "components": [
+                {
+                  "scalings": 6.008688,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "634.2504%",
+              "level": 11,
+              "components": [
+                {
+                  "scalings": 6.342504,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "667.632%",
+              "level": 12,
+              "components": [
+                {
+                  "scalings": 6.67632,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "709.359%",
+              "level": 13,
+              "components": [
+                {
+                  "scalings": 7.09359,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "751.086%",
+              "level": 14,
+              "components": [
+                {
+                  "scalings": 7.51086,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            },
+            {
+              "value": "792.813%",
+              "level": 15,
+              "components": [
+                {
+                  "scalings": 7.92813,
+                  "conditional": {
+                    "origin": "character",
+                    "attribute": "atk"
+                  }
+                }
+              ]
+            }
           ]
         },
         {
-          "name": "Recarga",
+          "name": "Tempo de Recarga",
           "power": [
-            { "value": "22s", "level": 1 },
-            { "value": "22s", "level": 2 },
-            { "value": "22s", "level": 3 },
-            { "value": "22s", "level": 4 },
-            { "value": "22s", "level": 5 },
-            { "value": "22s", "level": 6 },
-            { "value": "22s", "level": 7 },
-            { "value": "22s", "level": 8 },
-            { "value": "22s", "level": 9 },
-            { "value": "22s", "level": 10 },
-            { "value": "22s", "level": 11 },
-            { "value": "22s", "level": 12 },
-            { "value": "22s", "level": 13 }
+            {
+              "value": "22s",
+              "level": 1
+            },
+            {
+              "value": "22s",
+              "level": 2
+            },
+            {
+              "value": "22s",
+              "level": 3
+            },
+            {
+              "value": "22s",
+              "level": 4
+            },
+            {
+              "value": "22s",
+              "level": 5
+            },
+            {
+              "value": "22s",
+              "level": 6
+            },
+            {
+              "value": "22s",
+              "level": 7
+            },
+            {
+              "value": "22s",
+              "level": 8
+            },
+            {
+              "value": "22s",
+              "level": 9
+            },
+            {
+              "value": "22s",
+              "level": 10
+            },
+            {
+              "value": "22s",
+              "level": 11
+            },
+            {
+              "value": "22s",
+              "level": 12
+            },
+            {
+              "value": "22s",
+              "level": 13
+            },
+            {
+              "value": "22s",
+              "level": 14
+            },
+            {
+              "value": "22s",
+              "level": 15
+            }
           ]
         },
         {
           "name": "Energia Elemental",
           "power": [
-            { "value": "90", "level": 1 },
-            { "value": "90", "level": 2 },
-            { "value": "90", "level": 3 },
-            { "value": "90", "level": 4 },
-            { "value": "90", "level": 5 },
-            { "value": "90", "level": 6 },
-            { "value": "90", "level": 7 },
-            { "value": "90", "level": 8 },
-            { "value": "90", "level": 9 },
-            { "value": "90", "level": 10 },
-            { "value": "90", "level": 11 },
-            { "value": "90", "level": 12 },
-            { "value": "90", "level": 13 }
+            {
+              "value": "90",
+              "level": 1
+            },
+            {
+              "value": "90",
+              "level": 2
+            },
+            {
+              "value": "90",
+              "level": 3
+            },
+            {
+              "value": "90",
+              "level": 4
+            },
+            {
+              "value": "90",
+              "level": 5
+            },
+            {
+              "value": "90",
+              "level": 6
+            },
+            {
+              "value": "90",
+              "level": 7
+            },
+            {
+              "value": "90",
+              "level": 8
+            },
+            {
+              "value": "90",
+              "level": 9
+            },
+            {
+              "value": "90",
+              "level": 10
+            },
+            {
+              "value": "90",
+              "level": 11
+            },
+            {
+              "value": "90",
+              "level": 12
+            },
+            {
+              "value": "90",
+              "level": 13
+            },
+            {
+              "value": "90",
+              "level": 14
+            },
+            {
+              "value": "90",
+              "level": 15
+            }
           ]
         }
       ],
@@ -333,118 +2992,342 @@
   "passiveTalents": [
     {
       "name": "Sombra Sagrada",
-      "unlock": "Desbloqueado na Ascenção 1",
-      "description": "Ao lançar Grande Arte Secreta: Tenko Kenshin, cada Sesshou Sakura destruída redefinirá o Tempo de Recarga de uma carga de Evocação Yakan: Sesshou Sakura.",
-      "level": 1
+      "unlock": "Desbloqueado na Ascensão 1",
+      "description": "Ao lançar Grande Arte Secreta: Tenko Kenshin, cada Sesshou Sakura destruída redefinirá o Tempo de Recarga de uma carga de Evocação Yakan: Sesshou Sakura.\n\nKit aprimorado — estado condicional de Brilho Reluzente\nAo lançar Grande Arte Secreta: Tenko Kenshin, cada Sesshou Sakura envolvida redefinirá uma vez a recarga de Evocação Yakan: Sesshou Sakura.\nQuando houverem simultaneamente pelo menos 3 Sesshou Sakura por perto e lançar Evocação Yakan: Sesshou Sakura, Yae Miko realizará um ataque de relâmpago adicional, causando 40% de seu ATQ como Dano Electro.\nBrilho Reluzente: Supercondutor Estelar: o ataque adicional Electro causará uma instância de Dano Electro considerado Dano de Supercondutor Estelar. O Dano é de 50% de seu ATQ.",
+      "level": 1,
+      "modifiers": [],
+      "skills": [
+        {
+          "label": "Kit aprimorado (fora de Brilho Reluzente: Supercondutor Estelar) — ataque de relâmpago adicional ao lançar Habilidade Elemental com 3+ Sesshou Sakura próximas (40% do ATQ de Yae Miko como Dano Electro)",
+          "damageType": "ELECTRO",
+          "scalings": [
+            {
+              "type": "atk_percent",
+              "values": [0.4],
+              "conditional": {
+                "origin": "character",
+                "attribute": "atk"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Brilho Reluzente: Supercondutor Estelar — ataque de relâmpago adicional substituto ao lançar Habilidade Elemental com 3+ Sesshou Sakura próximas (50% do ATQ de Yae Miko como Dano Electro de Supercondutor Estelar)",
+          "damageType": "ELECTRO",
+          "reaction": ["STELLAR_CONDUCT"],
+          "scalings": [
+            {
+              "type": "atk_percent",
+              "values": [0.5],
+              "conditional": {
+                "origin": "character",
+                "attribute": "atk"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Bênção Iluminada",
-      "unlock": "Desbloqueado na Ascenção 4",
+      "unlock": "Desbloqueado na Ascensão 4",
       "description": "Cada ponto de Proficiência Elemental que Yae Miko possui aumenta o Dano infligido por Sesshou Sakura em 0.15%.",
-      "level": 4
+      "level": 4,
+      "modifiers": [
+        {
+          "label": "Bônus de Dano de Habilidade Elemental da Sesshou Sakura baseado na Proficiência Elemental de Yae Miko (0.15% por PE)",
+          "type": "dmg_percent",
+          "target": "elemental_skill",
+          "values": [0.0015],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        }
+      ]
     },
     {
       "name": "Meditações de uma Yako",
       "unlock": "Desbloqueado automaticamente",
-      "description": "Há 25% de chance de obter um Material de Talento extra aleatório da mesma região. A raridade será a mesma dos materiais consumidos ao fabricar."
+      "description": "Há 25% de chance de obter um Material de Talento extra aleatório da mesma região. A raridade será a mesma dos materiais consumidos ao fabricar.",
+      "modifiers": []
+    },
+    {
+      "name": "Proclamação da Purificação",
+      "unlock": "Desbloqueado automaticamente",
+      "description": "A duração de Sesshou Sakura é estendida em 10s. Depois que os personagens próximos desencadearem Supercondutor ou Supercondutor Estelar, o próximo relâmpago de Sesshou Sakura será fortalecido: aumenta o Dano causado em 80% do ATQ de Yae Miko. Esse efeito pode ser desencadeado uma vez a cada 2.5s.\nBrilho Reluzente: Supercondutor Estelar: quando o raio fortalecido por esse efeito atingir o inimigo, causará uma instância de Dano Electro adicional equivalente a 200% do ATQ de Yae Miko. Esse Dano é considerado Dano de Supercondutor Estelar.\nAlém disso, quando está no Campo da Estrela Polar, Yae Miko entrará no estado Brilho Reluzente: Supercondutor Estelar.",
+      "modifiers": [
+        {
+          "label": "Após membro próximo da equipe desencadear Supercondutor ou Supercondutor Estelar (TdR de 2.5s) — aumento de Dano Base do próximo relâmpago da Sesshou Sakura (80% do ATQ de Yae Miko)",
+          "type": "dmg_percent",
+          "target": "elemental_skill",
+          "values": [0.8],
+          "conditional": {
+            "origin": "character",
+            "attribute": "atk"
+          },
+          "bonus": true
+        }
+      ],
+      "skills": [
+        {
+          "label": "Brilho Reluzente: Supercondutor Estelar — Dano Electro adicional de Supercondutor Estelar quando o relâmpago fortalecido da Sesshou Sakura atinge (200% do ATQ de Yae Miko)",
+          "damageType": "ELECTRO",
+          "reaction": ["STELLAR_CONDUCT"],
+          "scalings": [
+            {
+              "type": "atk_percent",
+              "values": [2],
+              "conditional": {
+                "origin": "character",
+                "attribute": "atk"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "constellations": [
     {
       "name": "Oferenda Yakan",
       "unlock": "Constelação Lv. 1",
-      "description": "Cada vez que Grande Arte Secreta: Tenko Kenshin desencadeia Relâmpago de Kitsune Celestial, Yae Miko regenera para ela mesma 8 pontos de Energia Elemental.",
-      "level": 1
+      "description": "Cada vez que Grande Arte Secreta: Tenko Kenshin desencadeia Relâmpago de Kitsune Celestial, Yae Miko regenera para ela mesma 8 pontos de Energia Elemental.\n\nKit aprimorado — estado condicional de Brilho Reluzente\nCada vez que Grande Arte Secreta: Tenko Kenshin desencadeia Relâmpago de Kitsune Celestial, Yae Miko regenera para ela mesma 8 pontos de Energia Elemental. Depois que Yae Miko ativar Supercondutor, Supercondutor Estelar ou causar Dano de Supercondutor Estelar, os membros próximos da equipe ganham 50% Bônus de Dano Electro e Bônus de Dano de Supercondutor Estelar por 10s. Ativar essas reações novamente redefinirá a duração dos bônus de Dano.",
+      "level": 1,
+      "modifiers": [
+        {
+          "label": "Kit aprimorado — Bônus de Dano Electro para membros próximos da equipe por 10s após Yae Miko ativar Supercondutor/Supercondutor Estelar ou causar Dano de Supercondutor Estelar",
+          "type": "elemental_dmg_percent",
+          "element": "ELECTRO",
+          "values": [0.5],
+          "bonus": true
+        },
+        {
+          "label": "Kit aprimorado — Bônus de Dano de Supercondutor Estelar para membros próximos da equipe por 10s após Yae Miko ativar Supercondutor/Supercondutor Estelar ou causar Dano de Supercondutor Estelar",
+          "type": "dmg_percent",
+          "reaction": ["STELLAR_CONDUCT"],
+          "values": [0.5],
+          "bonus": true
+        }
+      ]
     },
     {
       "name": "Uivos ao Luar",
       "unlock": "Constelação Lv. 2",
-      "description": "Sesshou Sakura inicia no Nível 2 quando é criada. O nível máximo é aumentado para 4, e a AdE de seu ataque aumenta em 60%.",
-      "level": 2
+      "description": "Sesshou Sakura inicia no Nível 2 quando é criada. O nível máximo é aumentado para 4, e a AdE de seu ataque aumenta em 60%.\n\nKit aprimorado — estado condicional de Brilho Reluzente\nO nível inicial de Sesshou Sakura é elevado para Nível 2, o nível máximo é aumentado para o Nível 4 e a Área de ataque é aumentada em 60%. Além disso, quando a Sesshou Sakura estiver ativa, aumenta a Proficiência Elemental de Yae Miko e do personagem ativo próximo em 60/90/120/200 de acordo com a posição da Sesshou Sakura.",
+      "level": 2,
+      "modifiers": [
+        {
+          "label": "Kit aprimorado — Bônus de Proficiência Elemental para Yae Miko e o personagem ativo atual conforme o Nível 1/2/3/4 da Sesshou Sakura (60/90/120/200)",
+          "type": "elemental_mastery",
+          "values": [60, 90, 120, 200],
+          "bonus": true
+        }
+      ]
     },
     {
       "name": "Sete Transformações",
       "unlock": "Constelação Lv. 3",
       "description": "Aumenta o nível de Evocação Yakan: Sesshou Sakura em 3.\nNível máximo é 15.",
-      "level": 3
+      "level": 3,
+      "changes": [
+        {
+          "skillTalents": "Evocação Yakan: Sesshou Sakura",
+          "level": true,
+          "add": 3
+        }
+      ],
+      "modifiers": []
     },
     {
       "name": "Canalização da Sakura",
       "unlock": "Constelação Lv. 4",
-      "description": "Depois de o raio de Sesshou Sakura atingir os inimigos, todos os personagens próximos da equipe obterão 20% de Bônus de Dano Electro por 5s.",
-      "level": 4
+      "description": "Depois de o raio de Sesshou Sakura atingir os inimigos, todos os personagens próximos da equipe obterão 20% de Bônus de Dano Electro por 5s.\n\nKit aprimorado — estado condicional de Brilho Reluzente\nQuando o relâmpago de Sesshou Sakura atinge o inimigo, todos os personagens próximos obtêm 20% de Bônus de Dano Electro por 5s, e regeneram 8 de Energia Elemental para Yae Miko. Esse efeito de regeneração de Energia Elemental pode ser desencadeado uma vez a cada 5s. Além disso, aumenta o Dano do Supremo de Yae Miko em 100%.",
+      "level": 4,
+      "modifiers": [
+        {
+          "label": "Quando o relâmpago da Sesshou Sakura atinge inimigos — Bônus de Dano Electro para todos os membros próximos da equipe por 5s",
+          "type": "elemental_dmg_percent",
+          "element": "ELECTRO",
+          "values": [0.2],
+          "bonus": true
+        },
+        {
+          "label": "Kit aprimorado — Bônus de Dano da Explosão Elemental de Yae Miko",
+          "type": "dmg_percent",
+          "target": "elemental_burst",
+          "values": [1],
+          "bonus": true
+        }
+      ]
     },
     {
       "name": "Escárnio Implacável",
       "unlock": "Constelação Lv. 5",
       "description": "Aumenta o nível de Grande Arte Secreta: Tenko Kenshin em 3.\nNível máximo é 15.",
-      "level": 5
+      "level": 5,
+      "changes": [
+        {
+          "skillTalents": "Grande Arte Secreta: Tenko Kenshin",
+          "level": true,
+          "add": 3
+        }
+      ],
+      "modifiers": []
     },
     {
       "name": "Técnica Proibida: Massacre",
       "unlock": "Constelação Lv. 6",
-      "description": "Quando a Sesshou Sakura ataca os inimigos, ignora 60% de sua DEF.",
-      "level": 6
+      "description": "Quando a Sesshou Sakura ataca os inimigos, ignora 60% de sua DEF.\n\nKit aprimorado — estado condicional de Brilho Reluzente\nQuando a Sesshou Sakura atacar, ignorará 60% da DEF do inimigo. Aumenta o Dano CRIT do Dano de Supercondutor Estelar de Yae Miko em 200%.",
+      "level": 6,
+      "modifiers": [
+        {
+          "label": "Ataques de Habilidade Elemental da Sesshou Sakura ignoram 60% da DEF dos inimigos",
+          "type": "enemy_def_ignore",
+          "target": "elemental_skill",
+          "values": [0.6]
+        },
+        {
+          "label": "Kit aprimorado — Bônus de Dano CRIT para o Dano de Supercondutor Estelar de Yae Miko",
+          "type": "crit_dmg",
+          "reaction": ["STELLAR_CONDUCT"],
+          "values": [2],
+          "bonus": true
+        }
+      ]
     }
   ],
   "vision_key": "ELECTRO",
   "weapon_type": "CATALYST",
   "ascension_materials": {
     "level_20": [
-      { "name": "Mora", "value": 20000 },
-      { "name": "Lasca de Ametista Vajrada", "value": 1 },
-      { "name": "Fungos Marítimos", "value": 3 },
-      { "name": "Protetor de Mão Velho", "value": 3 }
+      {
+        "name": "Mora",
+        "value": 20000
+      },
+      {
+        "name": "Lasca de Ametista Vajrada",
+        "value": 1
+      },
+      {
+        "name": "Fungos Marítimos",
+        "value": 3
+      },
+      {
+        "name": "Protetor de Mão Velho",
+        "value": 3
+      }
     ],
     "level_40": [
-      { "name": "Mora", "value": 40000 },
-      { "name": "Fragmento de Ametista Vajrada", "value": 3 },
+      {
+        "name": "Mora",
+        "value": 40000
+      },
+      {
+        "name": "Fragmento de Ametista Vajrada",
+        "value": 3
+      },
       {
         "name": "Barbatana Falsa do Dragão Herdeiro das Profundezas",
         "value": 2
       },
-      { "name": "Fungos Marítimos", "value": 10 },
-      { "name": "Protetor de Mão Velho", "value": 15 }
+      {
+        "name": "Fungos Marítimos",
+        "value": 10
+      },
+      {
+        "name": "Protetor de Mão Velho",
+        "value": 15
+      }
     ],
     "level_50": [
-      { "name": "Mora", "value": 60000 },
-      { "name": "Fragmento de Ametista Vajrada", "value": 6 },
+      {
+        "name": "Mora",
+        "value": 60000
+      },
+      {
+        "name": "Fragmento de Ametista Vajrada",
+        "value": 6
+      },
       {
         "name": "Barbatana Falsa do Dragão Herdeiro das Profundezas",
         "value": 4
       },
-      { "name": "Fungos Marítimos", "value": 20 },
-      { "name": "Protetor de Mão Kageuchi", "value": 12 }
+      {
+        "name": "Fungos Marítimos",
+        "value": 20
+      },
+      {
+        "name": "Protetor de Mão Kageuchi",
+        "value": 12
+      }
     ],
     "level_60": [
-      { "name": "Mora", "value": 80000 },
-      { "name": "Pedaço de Ametista Vajrada", "value": 3 },
+      {
+        "name": "Mora",
+        "value": 80000
+      },
+      {
+        "name": "Pedaço de Ametista Vajrada",
+        "value": 3
+      },
       {
         "name": "Barbatana Falsa do Dragão Herdeiro das Profundezas",
         "value": 8
       },
-      { "name": "Fungos Marítimos", "value": 30 },
-      { "name": "Protetor de Mão Kageuchi", "value": 18 }
+      {
+        "name": "Fungos Marítimos",
+        "value": 30
+      },
+      {
+        "name": "Protetor de Mão Kageuchi",
+        "value": 18
+      }
     ],
     "level_70": [
-      { "name": "Mora", "value": 100000 },
-      { "name": "Pedaço de Ametista Vajrada", "value": 6 },
+      {
+        "name": "Mora",
+        "value": 100000
+      },
+      {
+        "name": "Pedaço de Ametista Vajrada",
+        "value": 6
+      },
       {
         "name": "Barbatana Falsa do Dragão Herdeiro das Profundezas",
         "value": 12
       },
-      { "name": "Fungos Marítimos", "value": 45 },
-      { "name": "Protetor de Mão Famoso", "value": 12 }
+      {
+        "name": "Fungos Marítimos",
+        "value": 45
+      },
+      {
+        "name": "Protetor de Mão Famoso",
+        "value": 12
+      }
     ],
     "level_80": [
-      { "name": "Mora", "value": 120000 },
-      { "name": "Gema de Ametista Vajrada", "value": 6 },
+      {
+        "name": "Mora",
+        "value": 120000
+      },
+      {
+        "name": "Gema de Ametista Vajrada",
+        "value": 6
+      },
       {
         "name": "Barbatana Falsa do Dragão Herdeiro das Profundezas",
         "value": 20
       },
-      { "name": "Fungos Marítimos", "value": 60 },
-      { "name": "Protetor de Mão Famoso", "value": 24 }
+      {
+        "name": "Fungos Marítimos",
+        "value": 60
+      },
+      {
+        "name": "Protetor de Mão Famoso",
+        "value": 24
+      }
     ]
   }
 }
