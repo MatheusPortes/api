@@ -5075,6 +5075,17 @@
             0.58, 0.62, 0.66, 0.7
           ],
           "bonus": true
+        },
+        {
+          "label": "C4 — Snow Swan's Dream party share (other nearby party members receive 50% of Snow Swan's Dream while active, indexed by effective Presto: Bluebird Finale Burst level 1–15) — Stellar Glimmer reaction DMG Bonus",
+          "type": "dmg_percent",
+          "unlock": "C4",
+          "reaction": ["STELLAR_GLIMMER"],
+          "values": [
+            0.07, 0.09, 0.11, 0.13, 0.15, 0.17, 0.19, 0.21, 0.23, 0.25, 0.27,
+            0.29, 0.31, 0.33, 0.35
+          ],
+          "bonus": true
         }
       ],
       "type": "ELEMENTAL_BURST"
@@ -5244,18 +5255,7 @@
       "unlock": "Constellation Lv. 4",
       "description": "The Elemental Burst Presto: Bluebird Finale is enhanced as follows: when Odette obtains Snow Swan's Dream, Stellar Glimmer reaction DMG dealt by other nearby party members is increased by 50% of Snow Swan Dream's effects.\n\nAdditionally, when a party member deals Stellar Glimmer reaction DMG to an opponent, Odette will also join in with a coordinated attack, dealing an instance of AoE Cryo DMG. This effect, which can trigger once every 3.5s, will be considered:\n·Radiance: Stellar-Conduct or when not in a Radiance state: Stellar-Conduct reaction DMG at 66% of Odette's ATK.\n·Radiance: Stellar Swirl: Stellar Swirl reaction DMG at 99% of Odette's ATK.",
       "level": 4,
-      "modifiers": [
-        {
-          "label": "C4 — Snow Swan's Dream party share (other nearby party members receive 50% of Snow Swan's Dream while active, indexed by effective Presto: Bluebird Finale Burst level 1–15) — Stellar Glimmer reaction DMG Bonus",
-          "type": "dmg_percent",
-          "reaction": ["STELLAR_GLIMMER"],
-          "values": [
-            0.07, 0.09, 0.11, 0.13, 0.15, 0.17, 0.19, 0.21, 0.23, 0.25, 0.27,
-            0.29, 0.31, 0.33, 0.35
-          ],
-          "bonus": true
-        }
-      ],
+      "modifiers": [],
       "skills": [
         {
           "label": "C4 — Coordinated Attack when a party member deals Stellar Glimmer reaction DMG (3.5s CD, Radiance: Stellar-Conduct or no Radiance state; AoE Cryo DMG considered Stellar-Conduct reaction DMG, 66% of Odette's ATK; mutually exclusive with Stellar Swirl variant)",

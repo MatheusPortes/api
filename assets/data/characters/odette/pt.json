@@ -5075,6 +5075,17 @@
             0.58, 0.62, 0.66, 0.7
           ],
           "bonus": true
+        },
+        {
+          "label": "C4 — Compartilhamento de Sonho do Cisne da Neve (outros membros próximos da equipe recebem 50% do efeito de Sonho do Cisne da Neve enquanto ativo, indexado pelo nível efetivo do Supremo Dança Rápida: Sonho de Penas Escuras 1–15) — Bônus de Dano de reação de Brilho Estelar",
+          "type": "dmg_percent",
+          "unlock": "C4",
+          "reaction": ["STELLAR_GLIMMER"],
+          "values": [
+            0.07, 0.09, 0.11, 0.13, 0.15, 0.17, 0.19, 0.21, 0.23, 0.25, 0.27,
+            0.29, 0.31, 0.33, 0.35
+          ],
+          "bonus": true
         }
       ],
       "type": "ELEMENTAL_BURST"
@@ -5244,18 +5255,7 @@
       "unlock": "Constelação Nível 4",
       "description": "O Supremo Dança Rápida: Sonho de Penas Escuras é fortalecido: quando Odette obter Sonho do Cisne da Neve, aumentará o Dano de Brilho Estelar dos outros personagens próximos. O aumento é de 50% do efeito Sonho do Cisne da Neve.\n\nAlém disso, quando um personagem da equipe causar Dano de Brilho Estelar contra um inimigo, Odette faz um Ataque Coordenado contra o inimigo, causando Dano Cryo em AdE uma vez. Esse efeito pode ser desencadeado uma vez a cada 3.5s, e o Dano é considerado de:\n· Quando está em Brilho Reluzente: Supercondutor Estelar ou não está em Brilho Reluzente: 66% do ATQ de Odette como Dano de Supercondutor Estelar.\n· Brilho Reluzente: Redemoinho Estelar: 99% do ATQ de Odette como Dano de Redemoinho Estelar.",
       "level": 4,
-      "modifiers": [
-        {
-          "label": "C4 — Compartilhamento de Sonho do Cisne da Neve (outros membros próximos da equipe recebem 50% do efeito de Sonho do Cisne da Neve enquanto ativo, indexado pelo nível efetivo do Supremo Dança Rápida: Sonho de Penas Escuras 1–15) — Bônus de Dano de reação de Brilho Estelar",
-          "type": "dmg_percent",
-          "reaction": ["STELLAR_GLIMMER"],
-          "values": [
-            0.07, 0.09, 0.11, 0.13, 0.15, 0.17, 0.19, 0.21, 0.23, 0.25, 0.27,
-            0.29, 0.31, 0.33, 0.35
-          ],
-          "bonus": true
-        }
-      ],
+      "modifiers": [],
       "skills": [
         {
           "label": "C4 — Ataque Coordenado quando um membro da equipe causa Dano de reação de Brilho Estelar (3,5s de Recarga, Brilho Reluzente: Supercondutor Estelar ou sem estado de Brilho Reluzente; Dano Cryo em AdE considerado Dano de reação Supercondutor Estelar, 66% do ATQ de Odette; mutuamente exclusivo com a variante de Redemoinho Estelar)",
