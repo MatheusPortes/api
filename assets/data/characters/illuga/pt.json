@@ -3283,10 +3283,10 @@
       "level": 4,
       "modifiers": [
         {
-          "label": "Crepúsculo do Caçador de Demônios (1/2/3 personagens Hydro ou Geo na equipe, selecionar um patamar, não acumulável) — adição adicional de Dano Base Geo de Ataque Normal da Canção de Luscinia com base na Proficiência Elemental de Illuga (7%/14%/24% da PE)",
+          "label": "Crepúsculo do Caçador de Demônios (1 personagem Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Ataque Normal da Canção de Luscinia com base na Proficiência Elemental de Illuga (7% da PE)",
           "type": "dmg_percent",
           "target": "normal_attack",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3294,10 +3294,10 @@
           "bonus": true
         },
         {
-          "label": "Crepúsculo do Caçador de Demônios (1/2/3 personagens Hydro ou Geo na equipe, selecionar um patamar, não acumulável) — adição adicional de Dano Base Geo de Ataque Carregado da Canção de Luscinia com base na Proficiência Elemental de Illuga (7%/14%/24% da PE)",
+          "label": "Crepúsculo do Caçador de Demônios (1 personagem Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Ataque Carregado da Canção de Luscinia com base na Proficiência Elemental de Illuga (7% da PE)",
           "type": "dmg_percent",
           "target": "charged_attack",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3305,10 +3305,10 @@
           "bonus": true
         },
         {
-          "label": "Crepúsculo do Caçador de Demônios (1/2/3 personagens Hydro ou Geo na equipe, selecionar um patamar, não acumulável) — adição adicional de Dano Base Geo de Ataque Imersivo da Canção de Luscinia com base na Proficiência Elemental de Illuga (7%/14%/24% da PE)",
+          "label": "Crepúsculo do Caçador de Demônios (1 personagem Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Ataque Imersivo da Canção de Luscinia com base na Proficiência Elemental de Illuga (7% da PE)",
           "type": "dmg_percent",
           "target": "plunging_attack",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3316,10 +3316,10 @@
           "bonus": true
         },
         {
-          "label": "Crepúsculo do Caçador de Demônios (1/2/3 personagens Hydro ou Geo na equipe, selecionar um patamar, não acumulável) — adição adicional de Dano Base Geo de Habilidade Elemental da Canção de Luscinia com base na Proficiência Elemental de Illuga (7%/14%/24% da PE)",
+          "label": "Crepúsculo do Caçador de Demônios (1 personagem Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Habilidade Elemental da Canção de Luscinia com base na Proficiência Elemental de Illuga (7% da PE)",
           "type": "dmg_percent",
           "target": "elemental_skill",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3327,10 +3327,10 @@
           "bonus": true
         },
         {
-          "label": "Crepúsculo do Caçador de Demônios (1/2/3 personagens Hydro ou Geo na equipe, selecionar um patamar, não acumulável) — adição adicional de Dano Base Geo de Supremo da Canção de Luscinia com base na Proficiência Elemental de Illuga (7%/14%/24% da PE)",
+          "label": "Crepúsculo do Caçador de Demônios (1 personagem Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Supremo da Canção de Luscinia com base na Proficiência Elemental de Illuga (7% da PE)",
           "type": "dmg_percent",
           "target": "elemental_burst",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3338,10 +3338,142 @@
           "bonus": true
         },
         {
-          "label": "Crepúsculo do Caçador de Demônios (1/2/3 personagens Hydro ou Geo na equipe, selecionar um patamar, não acumulável) — adição fixa adicional de Dano Base de Cristalização Lunar da Canção de Luscinia com base na Proficiência Elemental de Illuga (48%/96%/160% da PE)",
+          "label": "Crepúsculo do Caçador de Demônios (1 personagem Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição fixa adicional de Dano Base de Cristalização Lunar da Canção de Luscinia com base na Proficiência Elemental de Illuga (48% da PE)",
           "type": "dmg_percent",
           "reaction": ["LUNAR_CRYSTALLIZE"],
-          "values": [0.48, 0.96, 1.6],
+          "values": [0.48],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (2 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Ataque Normal da Canção de Luscinia com base na Proficiência Elemental de Illuga (14% da PE)",
+          "type": "dmg_percent",
+          "target": "normal_attack",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (2 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Ataque Carregado da Canção de Luscinia com base na Proficiência Elemental de Illuga (14% da PE)",
+          "type": "dmg_percent",
+          "target": "charged_attack",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (2 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Ataque Imersivo da Canção de Luscinia com base na Proficiência Elemental de Illuga (14% da PE)",
+          "type": "dmg_percent",
+          "target": "plunging_attack",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (2 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Habilidade Elemental da Canção de Luscinia com base na Proficiência Elemental de Illuga (14% da PE)",
+          "type": "dmg_percent",
+          "target": "elemental_skill",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (2 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Supremo da Canção de Luscinia com base na Proficiência Elemental de Illuga (14% da PE)",
+          "type": "dmg_percent",
+          "target": "elemental_burst",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (2 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição fixa adicional de Dano Base de Cristalização Lunar da Canção de Luscinia com base na Proficiência Elemental de Illuga (96% da PE)",
+          "type": "dmg_percent",
+          "reaction": ["LUNAR_CRYSTALLIZE"],
+          "values": [0.96],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (3 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Ataque Normal da Canção de Luscinia com base na Proficiência Elemental de Illuga (24% da PE)",
+          "type": "dmg_percent",
+          "target": "normal_attack",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (3 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Ataque Carregado da Canção de Luscinia com base na Proficiência Elemental de Illuga (24% da PE)",
+          "type": "dmg_percent",
+          "target": "charged_attack",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (3 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Ataque Imersivo da Canção de Luscinia com base na Proficiência Elemental de Illuga (24% da PE)",
+          "type": "dmg_percent",
+          "target": "plunging_attack",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (3 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Habilidade Elemental da Canção de Luscinia com base na Proficiência Elemental de Illuga (24% da PE)",
+          "type": "dmg_percent",
+          "target": "elemental_skill",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (3 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição adicional de Dano Base Geo de Supremo da Canção de Luscinia com base na Proficiência Elemental de Illuga (24% da PE)",
+          "type": "dmg_percent",
+          "target": "elemental_burst",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Crepúsculo do Caçador de Demônios (3 personagens Hydro ou Geo na equipe; patamar mutuamente exclusivo, selecionar um) — adição fixa adicional de Dano Base de Cristalização Lunar da Canção de Luscinia com base na Proficiência Elemental de Illuga (160% da PE)",
+          "type": "dmg_percent",
+          "reaction": ["LUNAR_CRYSTALLIZE"],
+          "values": [1.6],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"

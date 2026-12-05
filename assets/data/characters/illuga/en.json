@@ -3283,10 +3283,10 @@
       "level": 4,
       "modifiers": [
         {
-          "label": "Demonhunter's Dusk (1/2/3 Hydro or Geo characters in party, select one tier, non-stacking) — additional Nightingale's Song Geo Normal Attack Base DMG addition based on Illuga's Elemental Mastery (7%/14%/24% EM)",
+          "label": "Demonhunter's Dusk (1 Hydro or Geo character in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Normal Attack Base DMG addition based on Illuga's Elemental Mastery (7% EM)",
           "type": "dmg_percent",
           "target": "normal_attack",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3294,10 +3294,10 @@
           "bonus": true
         },
         {
-          "label": "Demonhunter's Dusk (1/2/3 Hydro or Geo characters in party, select one tier, non-stacking) — additional Nightingale's Song Geo Charged Attack Base DMG addition based on Illuga's Elemental Mastery (7%/14%/24% EM)",
+          "label": "Demonhunter's Dusk (1 Hydro or Geo character in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Charged Attack Base DMG addition based on Illuga's Elemental Mastery (7% EM)",
           "type": "dmg_percent",
           "target": "charged_attack",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3305,10 +3305,10 @@
           "bonus": true
         },
         {
-          "label": "Demonhunter's Dusk (1/2/3 Hydro or Geo characters in party, select one tier, non-stacking) — additional Nightingale's Song Geo Plunging Attack Base DMG addition based on Illuga's Elemental Mastery (7%/14%/24% EM)",
+          "label": "Demonhunter's Dusk (1 Hydro or Geo character in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Plunging Attack Base DMG addition based on Illuga's Elemental Mastery (7% EM)",
           "type": "dmg_percent",
           "target": "plunging_attack",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3316,10 +3316,10 @@
           "bonus": true
         },
         {
-          "label": "Demonhunter's Dusk (1/2/3 Hydro or Geo characters in party, select one tier, non-stacking) — additional Nightingale's Song Geo Elemental Skill Base DMG addition based on Illuga's Elemental Mastery (7%/14%/24% EM)",
+          "label": "Demonhunter's Dusk (1 Hydro or Geo character in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Elemental Skill Base DMG addition based on Illuga's Elemental Mastery (7% EM)",
           "type": "dmg_percent",
           "target": "elemental_skill",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3327,10 +3327,10 @@
           "bonus": true
         },
         {
-          "label": "Demonhunter's Dusk (1/2/3 Hydro or Geo characters in party, select one tier, non-stacking) — additional Nightingale's Song Geo Elemental Burst Base DMG addition based on Illuga's Elemental Mastery (7%/14%/24% EM)",
+          "label": "Demonhunter's Dusk (1 Hydro or Geo character in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Elemental Burst Base DMG addition based on Illuga's Elemental Mastery (7% EM)",
           "type": "dmg_percent",
           "target": "elemental_burst",
-          "values": [0.07, 0.14, 0.24],
+          "values": [0.07],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
@@ -3338,10 +3338,142 @@
           "bonus": true
         },
         {
-          "label": "Demonhunter's Dusk (1/2/3 Hydro or Geo characters in party, select one tier, non-stacking) — additional Nightingale's Song Lunar-Crystallize flat Base DMG addition based on Illuga's Elemental Mastery (48%/96%/160% EM)",
+          "label": "Demonhunter's Dusk (1 Hydro or Geo character in party; mutually exclusive tier, select one) — additional Nightingale's Song Lunar-Crystallize flat Base DMG addition based on Illuga's Elemental Mastery (48% EM)",
           "type": "dmg_percent",
           "reaction": ["LUNAR_CRYSTALLIZE"],
-          "values": [0.48, 0.96, 1.6],
+          "values": [0.48],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (2 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Normal Attack Base DMG addition based on Illuga's Elemental Mastery (14% EM)",
+          "type": "dmg_percent",
+          "target": "normal_attack",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (2 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Charged Attack Base DMG addition based on Illuga's Elemental Mastery (14% EM)",
+          "type": "dmg_percent",
+          "target": "charged_attack",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (2 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Plunging Attack Base DMG addition based on Illuga's Elemental Mastery (14% EM)",
+          "type": "dmg_percent",
+          "target": "plunging_attack",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (2 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Elemental Skill Base DMG addition based on Illuga's Elemental Mastery (14% EM)",
+          "type": "dmg_percent",
+          "target": "elemental_skill",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (2 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Elemental Burst Base DMG addition based on Illuga's Elemental Mastery (14% EM)",
+          "type": "dmg_percent",
+          "target": "elemental_burst",
+          "values": [0.14],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (2 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Lunar-Crystallize flat Base DMG addition based on Illuga's Elemental Mastery (96% EM)",
+          "type": "dmg_percent",
+          "reaction": ["LUNAR_CRYSTALLIZE"],
+          "values": [0.96],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (3 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Normal Attack Base DMG addition based on Illuga's Elemental Mastery (24% EM)",
+          "type": "dmg_percent",
+          "target": "normal_attack",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (3 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Charged Attack Base DMG addition based on Illuga's Elemental Mastery (24% EM)",
+          "type": "dmg_percent",
+          "target": "charged_attack",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (3 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Plunging Attack Base DMG addition based on Illuga's Elemental Mastery (24% EM)",
+          "type": "dmg_percent",
+          "target": "plunging_attack",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (3 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Elemental Skill Base DMG addition based on Illuga's Elemental Mastery (24% EM)",
+          "type": "dmg_percent",
+          "target": "elemental_skill",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (3 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Geo Elemental Burst Base DMG addition based on Illuga's Elemental Mastery (24% EM)",
+          "type": "dmg_percent",
+          "target": "elemental_burst",
+          "values": [0.24],
+          "conditional": {
+            "origin": "character",
+            "attribute": "elemental_mastery"
+          },
+          "bonus": true
+        },
+        {
+          "label": "Demonhunter's Dusk (3 Hydro or Geo characters in party; mutually exclusive tier, select one) — additional Nightingale's Song Lunar-Crystallize flat Base DMG addition based on Illuga's Elemental Mastery (160% EM)",
+          "type": "dmg_percent",
+          "reaction": ["LUNAR_CRYSTALLIZE"],
+          "values": [1.6],
           "conditional": {
             "origin": "character",
             "attribute": "elemental_mastery"
