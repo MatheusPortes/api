@@ -89,9 +89,18 @@
 
 ## Images and Generation
 
-- Store source image files without filename extensions. The API emits WebP by default and can emit PNG, JPG, or JPEG on request.
-- Character images commonly use `card`, `portrait`, `icon-big`, `icon-side`, `gacha-card`, `gacha-splash`, constellation, talent, and namecard names.
-- `icon-big` should be 256x256. Run `pnpm run gen` after changing it; generated 128px `icon` files are ignored.
+- Store source image files without filename extensions, preferably in high-quality WebP (`quality=92`, `RGBA` preserving transparency). The API emits WebP by default and can emit PNG, JPG, or JPEG on request.
+- Standardized dimensions for new and normalized images (preferring official HoYoWiki assets via `.opencode/skills/image-maintenance/SKILL.md` instead of upscaling low-resolution thumbnails):
+  - `artifacts/*`: `256x256` (5 pieces for standard sets, `circlet-of-logos` only for 1-piece sets; always map HoYoWiki `artifact_list` items via each entry's inner `position` field rather than the outer JSON key).
+  - `weapons/icon`: `256x256`.
+  - `characters/icon-big`: `256x256`. Run `pnpm run gen` after changing it; generated `128x128` `icon` files are ignored.
+  - `characters/talent-*` and `characters/constellation-1..6`: `128x128`.
+  - `characters/constellation`: `1080x1080`.
+  - `characters/gacha-splash`: `2048x1024` (preserve aspect ratio centered on a transparent `2048x1024` canvas when the source is not 2:1; omit for Travelers without gacha art).
+  - `characters/card`: proportional fit within `1080x1920` (e.g. `750x1800` scales proportionally to `800x1920` from HoYoWiki `gallery_character.pic` without distortion or cropping).
+  - `characters/portrait`: optional (use HoYoWiki `header_img_url` if available; do not source externally if absent).
+- Character passive icons follow Kamisato Ayaka's convention: `talent-passive-0` (utility / unlocked automatically), `talent-passive-1` (A1), `talent-passive-2` (A4), `talent-passive-3`, `talent-passive-4`, ... for additional combat/regional passives, and `talent-passive-misc` for alternate sprints.
+- Additional character image names such as `icon-side`, `gacha-card`, `constellation-shape`, `namecard-background`, and `outfit-*` may coexist on existing records.
 
 ## Legacy Data
 

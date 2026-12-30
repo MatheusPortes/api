@@ -21,7 +21,7 @@ Read this file first. It is the always-loaded routing layer; read only the addit
 
 Skills are discovered from `.opencode/skills/`; their full instructions load only when used.
 
-- `artifact-maintenance` and `calculation-mapping` may be selected automatically when their descriptions match the task.
+- `artifact-maintenance`, `calculation-mapping`, and `image-maintenance` may be selected automatically when their descriptions match the task.
 - `delivery-commit` is manual-only; invoke it explicitly with `@delivery-commit`.
 - Skills complement, rather than replace, the task-based spec loading above.
 
